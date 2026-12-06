@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Push notifications (bfclient.push): Android channels and "Notifications" screen (long press on the icon). -->
+<resources>
+    <string name="push_group">Server notifications</string>
+    <string name="push_channel_raid">Guild raids</string>
+    <string name="push_channel_raid_detail">Outposts taken, bosses defeated, new rounds and rewards to claim.</string>
+    <string name="push_channel_event">New week</string>
+    <string name="push_channel_event_detail">The week\'s featured event, gates, arena and quests.</string>
+    <string name="push_channel_gift">Gifts</string>
+    <string name="push_channel_gift_detail">Gifts sent to your gift box.</string>
+    <string name="push_channel_friend">Friends</string>
+    <string name="push_channel_friend_detail">Friend requests received and accepted.</string>
+    <string name="push_channel_server">Server</string>
+    <string name="push_channel_server_detail">Restarts and maintenance announced by the server.</string>
+    <string name="push_shortcut">Notifications</string>
+    <string name="push_title">Notifications</string>
+    <string name="push_explanation">The server can notify you even when the game is closed (raids, new week, gifts, friends, server). It goes through UnifiedPush: a distributor app on this phone, such as ntfy, keeps the connection to the server\'s notification service. Neither Google nor Firebase is involved.</string>
+    <string name="push_state_registered">Active: this phone receives the server\'s notifications.</string>
+    <string name="push_state_waiting">Registered: the server will learn about it the next time you open the game.</string>
+    <string name="push_state_no_server">This server does not send push notifications.</string>
+    <string name="push_state_no_distributor">No UnifiedPush distributor installed: install ntfy (F-Droid), set your server\'s ntfy address and account in it, then open the game again.</string>
+    <string name="push_state_failed">The distributor refused the registration: check its server address and account, then choose it again.</string>
+    <string name="push_state_unknown">Not registered yet: open the game once.</string>
+    <string name="push_state_disabled">Turned off on this phone.</string>
+    <string name="push_state_rejected">Notifications are blocked for this app in Android settings.</string>
+    <string name="push_distributor">Distributor: %s</string>
+    <string name="push_no_distributor">Distributor: none</string>
+    <string name="push_choose">Choose the distributor</string>
+    <string name="push_settings">Categories (Android settings)</string>
+    <string name="push_install">Get ntfy on F-Droid</string>
+    <string name="push_disable">Turn off push notifications</string>
+    <string name="push_enable">Turn on push notifications</string>
+    <string name="push_close">Close</string>
+</resources>

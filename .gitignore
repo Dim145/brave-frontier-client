@@ -1,0 +1,20 @@
+# Build outputs
+build/
+app/build/
+.gradle/
+local.properties
+*.apk
+*.idsig
+
+# Signing material: never in this repository
+keystore.properties
+*.jks
+*.keystore
+
+# Game data: never in this repository (taken from each person's APK at build time)
+*.so
+extracted/
+
+# Working files of the tools and the system
+.claude/
+.DS_Store

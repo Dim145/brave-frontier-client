@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Build number of the original 2.19.6.0, read by the game (BraveFrontier.getBuildNo). -->
+    <string name="build" translatable="false">2204191038</string>
+</resources>

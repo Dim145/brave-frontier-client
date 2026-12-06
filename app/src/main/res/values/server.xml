@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="server_title">Choose your server</string>
+    <string name="server_explanation">Address of the Brave Frontier server you play on.</string>
+    <string name="server_example">bf.example.org or 192.168.0.10:9960</string>
+    <string name="server_https">HTTPS (encrypted connection)</string>
+    <string name="server_advanced">Advanced options</string>
+    <string name="server_ca">Certificate authority (PEM), optional: only for a server with its own CA</string>
+    <string name="server_test">Test</string>
+    <string name="server_play">Play</string>
+    <string name="server_invalid">Invalid address: a host name or IP address, then an optional :port.</string>
+    <string name="server_attempt">Testing…</string>
+    <string name="server_ok">Server reachable.</string>
+    <string name="server_code">The server answered with code %d.</string>
+    <string name="server_failure">Connection failed: %s</string>
+    <string name="server_warning">Changing server erases this device\'s game data. Your account stays on the previous server: you can get it back there with your username and password (Menu › Account).</string>
+    <string name="server_confirmation">Erase this device\'s game data and switch server?</string>
+    <string name="server_restart">Server saved. The game will now close: open it again to play.</string>
+    <string name="server_shortcut">Change server</string>
+    <string name="server_files">Files host, optional: by default the address itself, in HTTPS for a server in HTTPS without its own CA, otherwise in HTTP. Without a scheme: HTTP</string>
+    <string name="server_address">Server address</string>
+    <string name="server_files_title">Files host</string>
+    <string name="server_files_hint">same address (default); host:port for HTTP</string>
+    <string name="server_ca_title">Certificate authority (PEM)</string>
+    <string name="server_ca_hint">only for a server with its own CA</string>
+    <string name="server_cancel">Cancel</string>
+    <string name="server_change">Switch</string>
+    <string name="server_footer">Private server · non-commercial fan project · v%s</string>
+    <string name="server_erasing">Erasing the previous server\'s game data…</string>
+    <string name="server_files_invalid">Invalid files host: host[:port] for HTTP, or https://host[:port] with a server in HTTPS without its own CA.</string>
+    <string name="server_ca_invalid">Invalid certificate authority: paste the CA certificate in PEM form (-----BEGIN CERTIFICATE-----), never a private key.</string>
+</resources>

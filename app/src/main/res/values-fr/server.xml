@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="server_title">Choisir le serveur</string>
+    <string name="server_explanation">Adresse du serveur Brave Frontier sur lequel vous jouez.</string>
+    <string name="server_example">bf.exemple.fr ou 192.168.0.10:9960</string>
+    <string name="server_https">HTTPS (connexion chiffrée)</string>
+    <string name="server_advanced">Options avancées</string>
+    <string name="server_ca">Autorité de certification (PEM), facultative : seulement pour un serveur avec sa propre CA</string>
+    <string name="server_test">Tester</string>
+    <string name="server_play">Jouer</string>
+    <string name="server_invalid">Adresse invalide : un nom d\'hôte ou une adresse IP, puis un :port facultatif.</string>
+    <string name="server_attempt">Essai en cours…</string>
+    <string name="server_ok">Serveur joignable.</string>
+    <string name="server_code">Le serveur a répondu avec le code %d.</string>
+    <string name="server_failure">Connexion impossible : %s</string>
+    <string name="server_warning">Changer de serveur efface les données du jeu sur cet appareil. Votre compte reste sur l\'ancien serveur : vous le retrouverez avec votre pseudo et votre mot de passe (Menu › Account).</string>
+    <string name="server_confirmation">Effacer les données du jeu sur cet appareil et changer de serveur ?</string>
+    <string name="server_restart">Serveur enregistré. Le jeu va se fermer : relancez-le pour jouer.</string>
+    <string name="server_shortcut">Changer de serveur</string>
+    <string name="server_files">Hôte des fichiers, facultatif : par défaut l\'adresse elle-même, en HTTPS pour un serveur en HTTPS sans CA propre, sinon en HTTP. Sans schéma : HTTP</string>
+    <string name="server_address">Adresse du serveur</string>
+    <string name="server_files_title">Hôte des fichiers</string>
+    <string name="server_files_hint">même adresse (par défaut) ; hôte:port pour du HTTP</string>
+    <string name="server_ca_title">Autorité de certification (PEM)</string>
+    <string name="server_ca_hint">seulement pour un serveur avec sa propre CA</string>
+    <string name="server_cancel">Annuler</string>
+    <string name="server_change">Changer</string>
+    <string name="server_footer">Serveur privé · projet de joueurs non commercial · v%s</string>
+    <string name="server_erasing">Effacement des données du jeu de l\'ancien serveur…</string>
+    <string name="server_files_invalid">Hôte des fichiers invalide : hôte[:port] pour du HTTP, ou https://hôte[:port] avec un serveur en HTTPS sans CA propre.</string>
+    <string name="server_ca_invalid">Autorité de certification invalide : collez le certificat de la CA au format PEM (-----BEGIN CERTIFICATE-----), jamais une clé privée.</string>
+</resources>

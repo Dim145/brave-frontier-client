@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="push_group">Notifications du serveur</string>
+    <string name="push_channel_raid">Raids de guilde</string>
+    <string name="push_channel_raid_detail">Avant-postes pris, boss vaincus, nouvelles manches et récompenses à réclamer.</string>
+    <string name="push_channel_event">Nouvelle semaine</string>
+    <string name="push_channel_event_detail">L\'événement vedette de la semaine, les portails, l\'arène et les quêtes.</string>
+    <string name="push_channel_gift">Cadeaux</string>
+    <string name="push_channel_gift_detail">Cadeaux envoyés dans votre boîte.</string>
+    <string name="push_channel_friend">Amis</string>
+    <string name="push_channel_friend_detail">Demandes d\'ami reçues et acceptées.</string>
+    <string name="push_channel_server">Serveur</string>
+    <string name="push_channel_server_detail">Redémarrages et maintenances annoncés par le serveur.</string>
+    <string name="push_shortcut">Notifications</string>
+    <string name="push_title">Notifications</string>
+    <string name="push_explanation">Le serveur peut vous prévenir même quand le jeu est fermé (raids, nouvelle semaine, cadeaux, amis, serveur). Il passe par UnifiedPush : une application de distribution sur ce téléphone, comme ntfy, garde la connexion avec le service de notifications du serveur. Ni Google ni Firebase n\'interviennent.</string>
+    <string name="push_state_registered">Actives : ce téléphone reçoit les notifications du serveur.</string>
+    <string name="push_state_waiting">Inscrit : le serveur l\'apprendra à la prochaine ouverture du jeu.</string>
+    <string name="push_state_no_server">Ce serveur n\'envoie pas de notifications push.</string>
+    <string name="push_state_no_distributor">Aucun distributeur UnifiedPush installé : installez ntfy (F-Droid), réglez-y l\'adresse ntfy et le compte de votre serveur, puis rouvrez le jeu.</string>
+    <string name="push_state_failed">Le distributeur a refusé l\'inscription : vérifiez son adresse de serveur et son compte, puis choisissez-le de nouveau.</string>
+    <string name="push_state_unknown">Pas encore inscrit : ouvrez le jeu une fois.</string>
+    <string name="push_state_disabled">Coupées sur ce téléphone.</string>
+    <string name="push_state_rejected">Les notifications de l\'application sont bloquées dans les réglages Android.</string>
+    <string name="push_distributor">Distributeur : %s</string>
+    <string name="push_no_distributor">Distributeur : aucun</string>
+    <string name="push_choose">Choisir le distributeur</string>
+    <string name="push_settings">Catégories (réglages Android)</string>
+    <string name="push_install">Obtenir ntfy sur F-Droid</string>
+    <string name="push_disable">Couper les notifications push</string>
+    <string name="push_enable">Rétablir les notifications push</string>
+    <string name="push_close">Fermer</string>
+</resources>

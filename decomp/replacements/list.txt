@@ -1,0 +1,9 @@
+# Functions of libgame.so replaced in the game by their decompiled version (libbfdecomp.so).
+# One line per function: source file (identical to the binary, without scaffolding), mangled symbol.
+src/p2-gen/BitmapLabel.cpp           _ZN11BitmapLabel11setPositionEff
+src/p1-gen/HomeScene2.cpp            _ZN10HomeScene218setPresentCntBadgeEv
+src/p2-gen/UnitListBaseScene.cpp     _ZN17UnitListBaseScene14onSceneVisibleEi
+src/p2-gen/ConfirmScene.cpp          _ZN12ConfirmScene12setBtnLLabelENSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEES6_
+src/p2-mst/TrophyGradeMstResponse.cpp _ZN22TrophyGradeMstResponse9readParamEiiPKcS1_b
+src/p1-mst/StampSetMstResponse.cpp   _ZN19StampSetMstResponse9readParamEiiPKcS1_b
+src/p1-mst/CampaignFlgMstResponse.cpp _ZN22CampaignFlgMstResponse9readParamEiiPKcS1_b
