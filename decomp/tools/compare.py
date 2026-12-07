@@ -193,6 +193,7 @@ def main():
     p.add_argument('--sym', action='append', default=[])
     p.add_argument('--diff', action='store_true', help='show the side-by-side disassembly of the differing functions')
     p.add_argument('--all', action='store_true', help='also show the diff of the identical functions')
+    p.add_argument('--compact', action='store_true', help='with --diff: only the differing lines and 2 lines around them')
     p.add_argument('--json')
     a = p.parse_args()
     orig = Original(a.lib)
@@ -220,7 +221,18 @@ def main():
             f'{r["diffs"]} differences out of {r["instructions"]} instr.' + (' ; ' + ', '.join(r['notes']) if r['notes'] else '')
         print(f'{r["status"]:10s} {r["sym"]}{weak} : {detail}')
         if r['diff'] and (a.all or r['status'] != 'identical'):
-            print('\n'.join(r['diff']))
+            lines = r['diff']
+            if a.compact:
+                bad = [i for i, x in enumerate(lines) if x.startswith('!')]
+                keep = sorted({j for i in bad for j in range(max(0, i - 2), min(len(lines), i + 3))})
+                out, last = [], -1
+                for j in keep:
+                    if j != last + 1:
+                        out.append('   ...')
+                    out.append(lines[j])
+                    last = j
+                lines = out
+            print('\n'.join(lines))
     for s in a.sym:
         if not any(r['sym'] == s for r in results):
             print(f'missing    {s}: not in the objects')

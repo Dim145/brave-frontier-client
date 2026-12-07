@@ -126,7 +126,7 @@ Results of the pilot (November 2026), each function re-checked by `verify.sh`:
 
 | Path | Contents |
 |---|---|
-| `src/` | decompiled functions and headers of the game's classes (`src/<batch>/`: batches of the C5 pilot) |
+| `src/` | decompiled functions and headers of the game's classes (`src/<batch>/`: batches of the C5 and DP1 pilots; `src/autogen/`: functions written by rule) |
 | `tools/bfelf.py` | reading of `libgame.so`: symbols, PLT, GOT, strings |
 | `tools/compare.py` | function-by-function comparison |
 | `tools/disas.py`, `tools/inventory.py`, `tools/vtable.py` | annotated disassembly, inventory, vtables |
@@ -134,3 +134,31 @@ Results of the pilot (November 2026), each function re-checked by `verify.sh`:
 | `tools/options.sh` | calibrated compile options |
 | `tools/ghidra/`, `tools/ghidra_hints.py` | Ghidra scripts (analysis settings, pseudo-code export), names given to Ghidra |
 | `scripts/` | Docker launchers |
+| `tools/shapes.py` | groups the game's functions by normalised instruction sequence ("shape") |
+| `tools/autogen.py`, `tools/autogen-internal.sh` | trivial functions written by rule, without an agent (DP1) |
+| `tools/cards.py` | compact work cards for agents: disassembly with readable names, callees, nearest neighbours (DP1) |
+
+## Lean pipeline (DP1 pilot, December 2026)
+
+The pilot measured what tooling can take off the agents' token bill:
+
+- **Rules instead of agents for small functions.** Among the game's 27,396 functions of 64 bytes or
+  less, 45 shapes cover 82 %.
+  - `scripts/decomp.sh bash tools/autogen-internal.sh [--classes N --seed S]` writes six kinds of
+    them: getters, setters, empty bodies, constants, and `std::string` getters and setters. Each
+    class gets a layout built from the offsets it reads.
+  - It then compiles them and compares them with the original. Over the whole game, all 12,823
+    written functions were identical, out of 13,633 candidates. They are kept in `src/autogen/`,
+    one file per class (1,554 classes).
+- **Work cards instead of exploration.** `tools/cards.py` prepares one file per function, and the
+  agent reads only that file.
+  - `--draw <seed> <min>:<max>:<count>…` picks functions whose shape no other function shares.
+  - `compare.py --diff --compact` prints only the differing lines, with 2 lines of context.
+- **A cheap model first, then escalation.** Results on 10 unique functions (7,084 bytes):
+  - Claude Sonnet matched 8 of them (87 % of the bytes) for about 242,000 agent tokens;
+  - Claude Opus, starting from Sonnet's attempts, matched the last two for about 267,000 more.
+  - The hard remainder costs as much as everything else.
+
+Shapes by size band: functions of 65 B to 1 KB repeat a shape for 38 % of their bytes, those of 1 to
+4 KB for 14 %, those above 4 KB for 3 %. Most of the code is unique, and that unique code is where
+the cost lies.
