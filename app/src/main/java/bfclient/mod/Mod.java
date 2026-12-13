@@ -163,6 +163,18 @@ public final class Mod {
     static native String reload();
 
     /**
+     * Vortex frames of the dungeons that never close show the server's "∞" text instead of
+     * staying empty (cpp/plate.c): null if in place, otherwise the reason.
+     */
+    static native String plate();
+
+    /**
+     * The News page sits on its popup on screens taller than 2:1 (cpp/newspage.c): null if in
+     * place, otherwise the reason.
+     */
+    static native String newsPage();
+
+    /**
      * The game's network thread waits at most 10 ms when curl asks for nothing (instead of 1 s, lost
      * after each TLS handshake) (cpp/connection.c): null if in place, otherwise the reason.
      */

@@ -120,6 +120,24 @@ final class Patches {
                 Log.i(TAG, "reload: in place");
             }
         }
+        if (!disabled.contains("plate")) {
+            // no file needed: the text comes with the PermitPlace rows of the server
+            String error = Mod.plate();
+            if (error != null) {
+                Log.w(TAG, "plate: not applied (" + error + ")");
+            } else {
+                Log.i(TAG, "plate: in place");
+            }
+        }
+        if (!disabled.contains("newspage")) {
+            // no file needed: the position comes from the game's own screen offset
+            String error = Mod.newsPage();
+            if (error != null) {
+                Log.w(TAG, "newspage: not applied (" + error + ")");
+            } else {
+                Log.i(TAG, "newspage: in place");
+            }
+        }
         if (!disabled.contains("multisummon")) {
             // no file needed: the button's image is the Honor gates' one, downloaded with the game files
             String error = Mod.multiSummon();

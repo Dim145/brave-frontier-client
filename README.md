@@ -94,7 +94,7 @@ long press on the icon offers "Change server".
 ## Private server features
 
 The mod adjusts `libgame.so` at load time, in C (`app/src/main/cpp/accounts.c`, `language.c`,
-`time.c`, `connection.c`, `session.c`, `reload.c`, `shop.c`, `multisummon.c`, `push.c`): it
+`time.c`, `connection.c`, `session.c`, `reload.c`, `shop.c`, `multisummon.c`, `newspage.c`, `plate.c`, `push.c`): it
 intercepts game functions by name, by address (libcurl, linked without symbols) or from a specific
 call site, and rewrites a few entries of method tables. It writes no byte of code into the game,
 except for the http/https scheme (API and files).
@@ -132,6 +132,16 @@ except for the http/https scheme (API and files).
     them), resummon gates, the tutorial gate, and every gate when the server sends
     `"multisummon": 0` or forces summon tickets; the log says why (tag `bfmod`, "multisummon: no
     button"). Details at the top of `multisummon.c`.
+- **newspage** (`newspage.c`): on a screen more than twice as tall as it is wide, the News page
+  (and the other pages of `WebViewScene`) sits inside its popup. The game puts it at a fixed
+  height meant for 2:1 screens; on a 904 × 2316 screen it came out about 240 px too high, over the
+  popup's title. The mod puts it 44 units below the top of the game's 320 × 568 picture, centred
+  on the screen, as a 16:9 screen has it.
+- **plate** (`plate.c`): the time frame painted at the bottom right of a Vortex banner, empty in the
+  original when the dungeon has no time limit, shows "∞" instead. The server marks these dungeons
+  (period text `s2gM3deu` starting with "∞", E57 in the server's `docs/intended-deviations.md`); the
+  mod writes that text where the game would write the time left, on dungeon banners and on the tile
+  of an area with a single dungeon. With a server that sends nothing, the frame stays empty.
 - **time** (`time.c`, `ServerTimeZone.java`): the server time is shown in the server's time zone
   (`getServerTimeZone.php`) instead of "PST" (E44 in the server's
   `docs/intended-deviations.md`).
@@ -179,7 +189,7 @@ except for the http/https scheme (API and files).
 
 Each one is applied only if what it requires is in the APK, and can be turned off with the
 `disabled_mods` preference of `BFCLIENT` (ids separated by commas: `accounts`, `language`, `time`,
-`wait`, `connection`, `session`, `push`, `reload`, `shop`, `multisummon`). From the original APK,
+`wait`, `connection`, `session`, `push`, `reload`, `shop`, `multisummon`, `newspage`, `plate`). From the original APK,
 this game data is added at build time:
 
 ```bash
