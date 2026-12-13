@@ -8,7 +8,7 @@
  * Until the process ends, the game therefore believes it has the file: it does not request it again, does not take
  * the APK's copy either, and the texture stays empty (black background, invisible footer).
  * At the next startup, the table is rebuilt from the disk and the file is downloaded again.
- * Seen on the emulator on 2026-11-21 (docs/notes/themes-saisonniers-etude.md, § 7).
+ * Seen on the emulator on 2026-11-21.
  *
  * The fix: after deleteLocalFile, the name is removed from this table, as if it had never
  * been downloaded. This is the state the game finds at the next launch, and that it already knows how to handle:

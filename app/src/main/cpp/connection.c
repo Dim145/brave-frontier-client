@@ -3,7 +3,7 @@
  * (unnamed function at libgame+0x102ea50), which drives libcurl 7.52.1 (statically linked, without
  * symbols) like libcurl's multi-app.c example.
  *
- * Study and measurements: docs/notes/connexion-persistante-etude.md in the server repository (§ 2.1, § 8).
+ * Server side: E45 in docs/intended-deviations.md of the server repository.
  *
  * "wait": the loop calls curl_multi_timeout, then select(). When curl gives no
  * timeout (-1), it sleeps 1 s by default; this happens right after a TLS handshake, hence one second

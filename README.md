@@ -94,10 +94,10 @@ long press on the icon offers "Change server".
 ## Private server features
 
 The mod adjusts `libgame.so` at load time, in C (`app/src/main/cpp/accounts.c`, `language.c`,
-`time.c`, `connection.c`, `session.c`, `reload.c`, `shop.c`, `push.c`): it intercepts game
-functions by name, by address (libcurl, linked without symbols) or from a specific call site, and
-rewrites a few entries of method tables. It writes no byte of code into the game, except for the
-http/https scheme (API and files).
+`time.c`, `connection.c`, `session.c`, `reload.c`, `shop.c`, `multisummon.c`, `push.c`): it
+intercepts game functions by name, by address (libcurl, linked without symbols) or from a specific
+call site, and rewrites a few entries of method tables. It writes no byte of code into the game,
+except for the http/https scheme (API and files).
 
 - **accounts**: Account button in the menu, username and password entry from the title screen,
   "Secure your account?" reminder;
@@ -108,8 +108,33 @@ http/https scheme (API and files).
   client reads `/bf/push/config` only while push notifications are on: with them off, or before the
   server has answered once, the button sends `#boutique`. The contract seen last is kept in the
   `server_contract` preference and forgotten when the server changes.
+- **multisummon** (`multisummon.c`): a "Multi Summon" button in the window of a gate paid in
+  gems (the one between the gate and its summon), for 10 summons in one request at 10 times the
+  gate's gem price; the single summon stays as it is. The game draws that button only for Honor
+  gates, but its touch handler and its request already take a count and the gate's currency; the
+  server takes up to 10 summons per request when its FeatureCheck says `"multisummon": 1` (the
+  server's default).
+  - The mod intercepts `SummonsDetailScene::setGachaInfo`. On a gem gate, it moves the x of the
+    `summons_btn` layout for the time of the call, so the game draws its Summon button in the
+    left quarter of the frame, as on an Honor gate. Then it adds the Honor gates' button
+    (`gacha_multi_summons_btn1.png`, from the game files) in the right quarter, with tag 3, a red
+    "10" badge, and the total price above it ("30 Gems").
+  - The button is active from 10 summons' worth of gems, greyed out below. A tap summons at once,
+    like the single summon of a gem gate: the window is the confirmation.
+  - When the player has summon tickets, the game draws "Use Summon Tickets" right of its button:
+    the Summon button then goes against the frame's left and the multi button, a little smaller,
+    to the right of the box.
+  - The multi summon is always paid in gems: with the box ticked, and on a gate that takes its own
+    tickets (for example "Rare Summon: All Star" and its "Brave Summon Ticket": the window reads
+    "Summon once for 1 Brave Summon Ticket"), where the single summon uses a ticket when the player
+    has one.
+  - Left alone: Honor gates (the game's own button), unit selector gates (the server does not sell
+    them), resummon gates, the tutorial gate, and every gate when the server sends
+    `"multisummon": 0` or forces summon tickets; the log says why (tag `bfmod`, "multisummon: no
+    button"). Details at the top of `multisummon.c`.
 - **time** (`time.c`, `ServerTimeZone.java`): the server time is shown in the server's time zone
-  (`getServerTimeZone.php`) instead of "PST" (`docs/notes/heure-serveur.md` in the server).
+  (`getServerTimeZone.php`) instead of "PST" (E44 in the server's
+  `docs/intended-deviations.md`).
 - **wait** (`connection.c`): the network thread's loop sleeps 1 s when curl gives it no timeout,
   which happens after each TLS handshake. It now waits only 10 ms: an HTTPS request no longer loses
   a second.
@@ -117,7 +142,7 @@ http/https scheme (API and files).
   (keep-alive), with TCP keepalive. It is reused as long as it was last used less than the delay
   announced by the server (`X-BF-Keep-Alive` header of `getServerTimeZone.php`) minus 10 s ago, or
   50 s without an announcement. API requests no longer reopen TCP and TLS every time
-  (`docs/notes/connexion-persistante-etude.md` in the server).
+  (E45 in the server's `docs/intended-deviations.md`).
 - **session** (`session.c`): the TLS session of a connection is resumed by the next one to the same
   server (abbreviated handshake, one round trip fewer). TLS tickets, which curl disables, are
   turned back on: Go's TLS server only resumes a session by ticket. The session is kept in memory
@@ -125,7 +150,7 @@ http/https scheme (API and files).
 - **reload** (`reload.c`): a file that the game deletes at login, on the order of a new row
   of the `F_RELOAD_FILE_MST` table (for example a seasonal theme of the server), is removed from
   `FileLoader`'s table of downloaded files. The game therefore downloads it again on this launch
-  instead of the next one (`docs/notes/themes-saisonniers-etude.md` in the server).
+  instead of the next one (X19 in the server's `docs/intended-deviations.md`).
 - **push** (`push.c`, `bfclient/push`): the server's push notifications through UnifiedPush,
   without Google or Firebase (`docs/push-notifications.md` in the server).
   - At launch, the client reads the server's VAPID key and contract (`/bf/push/config`; 404:
@@ -154,8 +179,8 @@ http/https scheme (API and files).
 
 Each one is applied only if what it requires is in the APK, and can be turned off with the
 `disabled_mods` preference of `BFCLIENT` (ids separated by commas: `accounts`, `language`, `time`,
-`wait`, `connection`, `session`, `push`, `reload`, `shop`). From the original APK, this game data is
-added at build time:
+`wait`, `connection`, `session`, `push`, `reload`, `shop`, `multisummon`). From the original APK,
+this game data is added at build time:
 
 ```bash
 BF_ASSETS="<directory>" scripts/build.sh <original APK> <output APK> [keystore.properties]

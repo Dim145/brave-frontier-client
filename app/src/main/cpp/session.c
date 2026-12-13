@@ -20,8 +20,6 @@
  *
  * Sessions stay in memory, never on disk: they carry the session secret.
  * They disappear with the process; an expired session is not offered.
- *
- * Study: docs/notes/connexion-persistante-etude.md in the server repository (batch P4).
  */
 #include <arpa/inet.h>
 #include <dlfcn.h>

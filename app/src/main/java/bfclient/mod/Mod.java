@@ -151,6 +151,12 @@ public final class Mod {
     static native String shop();
 
     /**
+     * "Multi Summon" button on gem gates, 10 summons in one request (cpp/multisummon.c): null if in
+     * place, otherwise the reason.
+     */
+    static native String multiSummon();
+
+    /**
      * Files erased by a new row of F_RELOAD_FILE_MST downloaded again from this launch on
      * (cpp/reload.c): null if in place, otherwise the reason.
      */

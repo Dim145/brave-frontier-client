@@ -38,7 +38,7 @@ if ! docker image inspect "$IMAGE" >/dev/null 2>&1; then
 fi
 
 ARGS=(--apk "/input/$(basename "$SRC")" --output "/output/$(basename "$OUT")")
-MOUNTS=(-v "$(dirname "$SRC"):/input:ro" -v "$(dirname "$OUT"):/output" -v bf-client-gradle:/cache/gradle)
+MOUNTS=(-v "$(dirname "$SRC"):/input:ro" -v bf-client-gradle:/cache/gradle)
 if [ $# -ge 3 ] && [ -n "$3" ]; then
     PROPS="$(abs "$3")"
     MOUNTS+=(-v "$(dirname "$PROPS"):/keys:ro")
@@ -67,9 +67,21 @@ done
 [ $# -ge 4 ] && ARGS+=(--package "$4")
 [ $# -ge 5 ] && ARGS+=(--name "$5")
 
-# The sources go through a tar stream and not a mount: under load, Docker Desktop can serve
-# a stale version of a modified file.
+# The sources go in and the APK comes out through tar streams, not mounts: under load, Docker
+# Desktop can serve a stale version of a modified file, and once wrote an output APK full of
+# zeros through the mount (apksigner then fails on "Not a Local File Header"). The build's own
+# messages go to stderr, stdout carries the APK and its SHA-256, checked here before the APK
+# takes its place.
+STAGE="$(mktemp -d "$(dirname "$OUT")/.build-XXXXXX")"
+trap 'rm -rf "$STAGE"' EXIT
 COPYFILE_DISABLE=1 tar --no-xattrs -C "$CLIENT" --exclude=./app/build --exclude=./build --exclude=./.gradle --exclude=./.git -cf - . |
     docker run --rm -i --platform "$PLATFORM" "${MOUNTS[@]}" "$IMAGE" sh -c \
-        'mkdir -p /client && tar -C /client -xf - && exec python3 -I /client/tools/build.py "$@"' \
-        build "${ARGS[@]}"
+        'mkdir -p /client /output && tar -C /client -xf - && python3 -I /client/tools/build.py "$@" >&2 &&
+         cd /output && sha256sum -- * > /tmp/SHA256SUMS && mv /tmp/SHA256SUMS . && tar -cf - .' \
+        build "${ARGS[@]}" |
+    tar -C "$STAGE" -xf -
+SUM=(shasum -a 256)
+command -v sha256sum >/dev/null && SUM=(sha256sum)
+(cd "$STAGE" && "${SUM[@]}" -c --quiet SHA256SUMS) || { echo "the APK came out damaged" >&2; exit 1; }
+mv -f "$STAGE/$(basename "$OUT")" "$OUT"
+echo "Copied to $OUT"

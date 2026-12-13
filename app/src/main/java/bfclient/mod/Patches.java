@@ -10,15 +10,17 @@ import java.util.Set;
 
 /**
  * Functions of libgame.so added at run time by the mod, in C (cpp/accounts.c, cpp/language.c,
- * cpp/shop.c, cpp/time.c, cpp/connection.c, cpp/session.c, cpp/push.c, cpp/reload.c), one module per
- * id: accounts (Account page, transfer screen, "Secure your account?" reminder); language (phone
- * language, choice in the options, French column); time (server time and time zone, see
- * {@link ServerTimeZone}); wait (the network thread no longer sleeps 1 s after each TLS handshake);
- * connection (API connections kept open from one request to the next); session (TLS sessions resumed
- * from one connection to the next); push (UnifiedPush registration added to Initialize); reload
- * (files erased by F_RELOAD_FILE_MST downloaded again from this launch on, for example a seasonal
- * theme); shop (Gems button to the shop page). Each one is applied only if what it needs is there,
- * and none whose id is in the "disabled_mods" preference (ids separated by commas or spaces).
+ * cpp/shop.c, cpp/time.c, cpp/connection.c, cpp/session.c, cpp/push.c, cpp/reload.c,
+ * cpp/multisummon.c), one module per id: accounts (Account page, transfer screen, "Secure your
+ * account?" reminder); language (phone language, choice in the options, French column); time
+ * (server time and time zone, see {@link ServerTimeZone}); wait (the network thread no longer
+ * sleeps 1 s after each TLS handshake); connection (API connections kept open from one request to
+ * the next); session (TLS sessions resumed from one connection to the next); push (UnifiedPush
+ * registration added to Initialize); reload (files erased by F_RELOAD_FILE_MST downloaded again
+ * from this launch on, for example a seasonal theme); multisummon (Multi Summon button on gem
+ * gates, cpp/multisummon.c); shop (Gems button to the shop page). Each one is applied only if what
+ * it needs is there, and none whose id is in the "disabled_mods" preference (ids separated by
+ * commas or spaces).
  */
 final class Patches {
 
@@ -116,6 +118,15 @@ final class Patches {
                 Log.w(TAG, "reload: not applied (" + error + ")");
             } else {
                 Log.i(TAG, "reload: in place");
+            }
+        }
+        if (!disabled.contains("multisummon")) {
+            // no file needed: the button's image is the Honor gates' one, downloaded with the game files
+            String error = Mod.multiSummon();
+            if (error != null) {
+                Log.w(TAG, "multisummon: not applied (" + error + ")");
+            } else {
+                Log.i(TAG, "multisummon: in place");
             }
         }
         if (!disabled.contains("shop")) {
