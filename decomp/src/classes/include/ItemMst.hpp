@@ -1,0 +1,131 @@
+#pragma once
+// ItemMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class ItemMst : public cocos2d::CCObject {
+public:
+    std::string _getMstKeyFromItemType();
+    int getItemType();
+    bool isCAItem();
+    ItemMst();
+    ~ItemMst();
+    std::string getItemID();
+    void setItemID(std::string);
+    std::string getItemName();
+    void setItemName(std::string);
+    std::string getItemNameS();
+    void setItemNameS(std::string);
+    void setItemType(int);
+    int getItemKbn();
+    void setItemKbn(int);
+    std::string getItemImg();
+    void setItemImg(std::string);
+    std::string getItemImgS();
+    void setItemImgS(std::string);
+    void setItemKind(std::string);
+    std::string getItemKind();
+    int getSell();
+    void setSell(int);
+    std::string getEffectGroupID();
+    void setEffectGroupID(std::string);
+    int getTargetType();
+    void setTargetType(int);
+    int getTargetArea();
+    void setTargetArea(int);
+    std::string getProcessID();
+    void setProcessID(std::string);
+    std::string getProcessParam();
+    void setProcessParam(std::string);
+    int getMaxNum();
+    void setMaxNum(int);
+    int getMaxEquipNum();
+    void setMaxEquipNum(int);
+    int getSphereExP();
+    void setSphereExp(int);
+    int getCautionType();
+    void setCautionType(int);
+    std::string getDescription();
+    void setDescription(std::string);
+    std::string getMessage();
+    void setMessage(std::string);
+    int getIconType();
+    void setIconType(int);
+    int getIconColor();
+    void setIconColor(int);
+    int getRare();
+    void setRare(int);
+    bool getDispDictFlg();
+    void setDispDictFlg(bool);
+    int getDispOrder();
+    void setDispOrder(int);
+    int getRaidFlg();
+    void setRaidFlg(int);
+    int getRaidUsageType();
+    void setRaidUsageType(int);
+    int getEp3Flg();
+    void setEp3Flg(int);
+    int getMultiFlg();
+    void setMultiFlg(int);
+    void isMultiTargetField();
+    bool isMultiFieldBuffItem();
+    void isMultiNonUnitEffect();
+    int getItemFrameNameKeyID();
+    std::string getItemFrameName();
+    std::string getItemFrameName(bool);
+    int getCAItemLimit() const;
+    void setCAItemLimit(int);
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    bool m_30;
+    char _p31[0xf];
+    void* m_40;
+    bool m_48;
+    char _p49[0xf];
+    void* m_58;
+    int m_60;
+    int m_64;
+    std::string m_68;
+    std::string m_80;
+    std::string m_98;
+    SafeInt m_b0;
+    int m_bc;
+    int m_c0;
+    char _pc4[0x4];
+    bool m_c8;
+    char _pc9[0xf];
+    void* m_d8;
+    bool m_e0;
+    char _pe1[0xf];
+    void* m_f0;
+    SafeInt m_f8;
+    SafeInt m_104;
+    SafeInt m_110;
+    int m_11c;
+    bool m_120;
+    char _p121[0xf];
+    void* m_130;
+    bool m_138;
+    char _p139[0xf];
+    void* m_148;
+    int m_150;
+    int m_154;
+    std::string m_158;
+    int m_170;
+    bool m_174;
+    char _p175[0x3];
+    int m_178;
+    int m_17c;
+    int m_180;
+    int m_184;
+    int m_188;
+    int m_18c;
+};

@@ -1,0 +1,33 @@
+#pragma once
+// GuildPusherCheckerScene: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+#include <GameScene.hpp>
+class LayoutControl;
+class GuildPusherCheckerScene : public GameScene {
+public:
+    virtual void initialize(); // 0x228
+    virtual void onSceneVisible(); // 0x230
+    virtual void onSceneInvisible(); // 0x248
+    virtual void initConnect(); // 0x260
+    virtual void loadFiles(); // 0x270
+    virtual bool checkConnectResult(); // 0x310
+    virtual void updateEvent(); // 0x3a8
+    virtual void setLayoutControl(LayoutControl*); // 0x3b8
+    virtual void initSubHeader(); // 0x3d0
+    GuildPusherCheckerScene(bool);
+    ~GuildPusherCheckerScene();
+    // members
+    bool m_338;
+    bool m_339;
+    bool m_33a;
+    bool m_33b;
+};

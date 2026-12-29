@@ -1,0 +1,151 @@
+#pragma once
+// MonsterMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class MonsterMst : public cocos2d::CCObject {
+public:
+    virtual std::string getCursorDispPos() const; // 0x28
+    virtual void setCursorDispPos(std::string); // 0x30
+    virtual long long getCurrentHp() const; // 0x38
+    virtual void setCurrentHp(long long); // 0x40
+    MonsterMst();
+    ~MonsterMst();
+    void initData();
+    std::string getMonsterID();
+    void setMonsterID(std::string);
+    std::string getMonsterName();
+    void setMonsterName(std::string);
+    long long getHp();
+    void setHp(long long);
+    int getAtk();
+    void setAtk(int);
+    int getDef();
+    void setDef(int);
+    int getElement();
+    void setElement(int);
+    int getExp();
+    void setExp(int);
+    int getAmount();
+    void setAmount(int);
+    std::string getImgA();
+    void setImgA(std::string);
+    std::string getAnmCgg();
+    void setAnmCgg(std::string);
+    std::string getUnitID();
+    void setUnitID(std::string);
+    std::string getDescription();
+    void setDescription(std::string);
+    int getMoveSpeed();
+    void setMoveSpeed(int);
+    int getActionMoveType();
+    void setAttackMoveType(int);
+    int getBackMoveType();
+    void setBackMoveType(int);
+    std::string getEffectFrame();
+    void setEffectFrame(std::string);
+    std::string getDamageFrame();
+    void setDamageFrame(std::string);
+    std::string getAiID();
+    void setAiID(std::string);
+    int getAfterImage();
+    void setAfterImage(int);
+    int getMaxActCnt();
+    void setMaxActCnt(int);
+    int getMinActCnt();
+    void setMinActCnt(int);
+    float getActRate();
+    void setActRate(float);
+    std::string getMonsterSkillID();
+    void setMonsterSkillID(std::string);
+    int getSkillMoveType();
+    void setSkillMoveType(int);
+    int getSkillLevel();
+    void setSkillLevel(int);
+    int getDropCheckCnt();
+    void setDropCheckCnt(int);
+    void setBadStateResists(std::string);
+    std::string getBadStateResists();
+    int getMaxZelDrop();
+    void setMaxZelDrop(int);
+    int getZelDropCnt();
+    void setZelDropCnt(int);
+    int getMaxKarmaDrop();
+    void setMaxKarmaDrop(int);
+    int getKarmaDropCnt();
+    void setKarmaDropCnt(int);
+    void setHpDispPos(std::string);
+    std::string getHpDispPos();
+    std::string getPassiveProcessID();
+    void setPassiveProcessID(std::string);
+    std::string getPassiveProcessParam();
+    void setPassiveProcessParam(std::string);
+    void setMoveOffset(std::string);
+    std::string getMoveOffset();
+    cocos2d::CCPoint getMoveOffsetPoint();
+    void setDebuffResist(std::string);
+    std::string getDebuffResist();
+    void setDamageResist(std::string);
+    std::string getDamageResist();
+    void setWait(int);
+    int getWait();
+    void setGuildPropertyLevel(int);
+    int getGuildPropertyLevel();
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    std::string m_30;
+    void* m_48;
+    SafeInt m_50;
+    SafeInt m_5c;
+    int m_68;
+    SafeInt m_6c;
+    SafeInt m_78;
+    char _p84[0x4];
+    bool m_88;
+    char _p89[0xf];
+    int m_98;
+    char _p9c[0x4];
+    std::string m_a0;
+    std::string m_b8;
+    std::string m_d0;
+    int m_e8;
+    int m_ec;
+    int m_f0;
+    int m_f4;
+    std::string m_f8;
+    std::string m_110;
+    std::string m_128;
+    std::string m_140;
+    int m_158;
+    SafeInt m_15c;
+    SafeInt m_168;
+    float m_174;
+    std::string m_178;
+    int m_190;
+    SafeInt m_194;
+    std::string m_1a0;
+    SafeInt m_1b8;
+    SafeInt m_1c4;
+    SafeInt m_1d0;
+    SafeInt m_1dc;
+    std::string m_1e8;
+    std::string m_200;
+    std::string m_218;
+    std::string m_230;
+    std::string m_248;
+    std::string m_260;
+    int m_278;
+    char _p27c[0x4];
+    std::string m_280;
+    int m_298;
+    char _p29c[0x4];
+    void* m_2a0;
+};

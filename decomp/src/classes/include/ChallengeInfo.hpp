@@ -1,0 +1,120 @@
+#pragma once
+// ChallengeInfo: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class ChallengeItemMst;
+class ChallengeResReward;
+class ChallengeInfo : public cocos2d::CCObject {
+public:
+    static ChallengeInfo* shared();
+    ChallengeInfo();
+    void lobbyClean();
+    void responseClean();
+    ~ChallengeInfo();
+    bool getInitFlg();
+    void setInitFlg(bool);
+    std::string getUid();
+    void setUid(std::string);
+    int getFrohunFlg();
+    void setFrohunFlg(int);
+    std::string getFrohunID();
+    void setFrohunID(std::string);
+    int getFrohunStat();
+    void setFrohunStat(int);
+    std::string getFrohunTerm();
+    void setFrohunTerm(std::string);
+    int getFrohunTry();
+    void setFrohunTry(int);
+    std::string getChallengeFixPt(std::string);
+    std::string getComment();
+    void setComment(std::string);
+    void selectItemSetClean();
+    void rewPtRemoveAllObjects();
+    void rewPgRemoveAllObjects();
+    ChallengeItemMst* getSelectItemSet();
+    void setSelectItemSet(ChallengeItemMst*);
+    int getStartScore();
+    void setStartScore(int);
+    void* getResScore();
+    void setResScore(long long);
+    std::string getResNote();
+    void setResNote(std::string);
+    int getResProgress();
+    void setResProgress(int);
+    void getBattleDataSet();
+    void setResWinScore(int);
+    void setResDeadScore(int);
+    void setResSparkScore(int);
+    void setResOverKillScore(int);
+    void setResMultiKillScore(int);
+    void setResWeakAtkScore(int);
+    int getResWinScore();
+    int getResDeadScore();
+    int getResSparkScore();
+    int getResOverKillScore();
+    int getResMultiKillScore();
+    int getResWeakAtkScore();
+    std::string getResGradeID();
+    void setResGradeID(std::string);
+    int getResGetZel();
+    void setResGetZel(int);
+    int getResGetKarma();
+    void setResGetKarma(int);
+    int getResGetSearch();
+    void setResGetSearch(int);
+    float getResBonusRate();
+    void setResBonusRate(float);
+    int getResRankBefore();
+    void setResRankBefore(int);
+    int getResRankNow();
+    void setResRankNow(int);
+    void rewPtAddObject(ChallengeResReward*);
+    void* rewPtGetObject(int);
+    void* rewPtGetList();
+    void rewPgAddObject(ChallengeResReward*);
+    void* rewPgGetObject(int);
+    void* rewPgGetList();
+    // members
+    bool m_15;
+    char _p16[0x2];
+    std::string m_18;
+    void* m_30;
+    int m_38;
+    char _p3c[0x4];
+    std::string m_40;
+    int m_58;
+    char _p5c[0x4];
+    std::string m_60;
+    int m_78;
+    char _p7c[0x4];
+    std::string m_80;
+    int m_98;
+    char _p9c[0x4];
+    void* m_a0;
+    std::string m_a8;
+    int m_c0;
+    SafeInt m_c4;
+    SafeInt m_d0;
+    SafeInt m_dc;
+    SafeInt m_e8;
+    SafeInt m_f4;
+    SafeInt m_100;
+    char _p10c[0x4];
+    std::string m_110;
+    SafeInt m_128;
+    SafeInt m_134;
+    SafeInt m_140;
+    float m_14c;
+    SafeInt m_150;
+    SafeInt m_15c;
+    void* m_168;
+    void* m_170;
+};

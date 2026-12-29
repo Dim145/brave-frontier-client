@@ -1,0 +1,131 @@
+#pragma once
+// PvpFixedSettingMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class PvpFixedSettingMst : public cocos2d::CCObject {
+public:
+    enum ENABLED_PART { P0, P1, P2, P3, P4, P5 };
+    PvpFixedSettingMst();
+    ~PvpFixedSettingMst();
+    std::string getID() const;
+    void setID(std::string const&);
+    float getAtkMod(int);
+    void setAtkMod(std::string);
+    float getDefMod(int);
+    void setDefMod(std::string);
+    float getHpMod(int);
+    void setHpMod(std::string);
+    float getRecMod(int);
+    void setRecMod(std::string);
+    float getHeartCrystalRevRateMod(int);
+    void setHeartCrystalRevRateMod(std::string);
+    float getBBDmgMod(int);
+    void setBBDmgMod(std::string);
+    float getSBBDmgMod(int);
+    void setSBBDmgMod(std::string);
+    float getUBBDmgMod(int);
+    void setUBBDmgMod(std::string);
+    float getBBCrystalRevRateMod(int);
+    void setBBCrystalRevRateMod(std::string);
+    float getGeneralBBFillRate(int);
+    void setGeneralBBFillRate(std::string);
+    float getActiveHealingCap(int);
+    void setActiveHealingCap(std::string);
+    float getPassiveHealingCap(int);
+    void setPassiveHealingCap(std::string);
+    float getMitigationCap(int);
+    void setMitigationCap(std::string);
+    float getDamageDecreaseCap(int);
+    void setDamageDecreaseCap(std::string);
+    float getElemDamageDecreaseCap(int);
+    void setElemDamageDecreaseCap(std::string);
+    float getActiveReraiseCap(int);
+    void setActiveReraiseCap(std::string);
+    float getPassiveReraiseCap(int);
+    void setPassiveReraiseCap(std::string);
+    float getActiveDamageOverTimeCap(int);
+    void setActiveDamageOverTimeCap(std::string);
+    float getPassiveDamageOverTimeCap(int);
+    void setPassiveDamageOverTimeCap(std::string);
+    float getBBReduceCap(int);
+    void setBBReduceCap(std::string);
+    bool isUnitPartEnabled(int, PvpFixedSettingMst::ENABLED_PART);
+    void setUnitEnabledParts(std::string);
+    float getPassiveNoDamageCap(int);
+    void setPassiveNoDamageCap(std::string);
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    void* m_30;
+    void* m_38;
+    void* m_40;
+    void* m_48;
+    void* m_50;
+    void* m_58;
+    void* m_60;
+    void* m_68;
+    void* m_70;
+    void* m_78;
+    void* m_80;
+    void* m_88;
+    void* m_90;
+    void* m_98;
+    void* m_a0;
+    void* m_a8;
+    void* m_b0;
+    void* m_b8;
+    void* m_c0;
+    void* m_c8;
+    void* m_d0;
+    void* m_d8;
+    void* m_e0;
+    void* m_e8;
+    void* m_f0;
+    void* m_f8;
+    void* m_100;
+    void* m_108;
+    void* m_110;
+    void* m_118;
+    void* m_120;
+    void* m_128;
+    void* m_130;
+    void* m_138;
+    void* m_140;
+    void* m_148;
+    void* m_150;
+    void* m_158;
+    void* m_160;
+    void* m_168;
+    void* m_170;
+    void* m_178;
+    void* m_180;
+    void* m_188;
+    void* m_190;
+    void* m_198;
+    void* m_1a0;
+    void* m_1a8;
+    void* m_1b0;
+    void* m_1b8;
+    void* m_1c0;
+    void* m_1c8;
+    void* m_1d0;
+    void* m_1d8;
+    void* m_1e0;
+    void* m_1e8;
+    void* m_1f0;
+    void* m_1f8;
+    void* m_200;
+    void* m_208;
+    std::string m_210;
+    void* m_228;
+    void* m_230;
+    void* m_238;
+};

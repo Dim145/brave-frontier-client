@@ -11,8 +11,10 @@ mkdir -p build
 objects=()
 for s in "${sources[@]}"; do
     o="build/$(basename "${s%.*}").o"
+    include=()
+    [[ "$s" == src/classes/* ]] && include=(-Isrc/classes/include)   # whole classes have their own headers
     # shellcheck disable=SC2086
-    clang++ ${BF_CXXFLAGS:-$CXXFLAGS_DEFAULT} -c "$s" -o "$o"
+    clang++ ${include[@]+"${include[@]}"} ${BF_CXXFLAGS:-$CXXFLAGS_DEFAULT} -c "$s" -o "$o"
     objects+=("$o")
 done
 cd tools

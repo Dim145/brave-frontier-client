@@ -1,0 +1,109 @@
+#pragma once
+// UnitOpeResult: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class UnitOpeResult : public cocos2d::CCObject {
+public:
+    static UnitOpeResult* shared();
+    UnitOpeResult();
+    ~UnitOpeResult();
+    void init();
+    std::string getUnitID();
+    void setUnitID(std::string);
+    std::string getUserUnitID();
+    void setUserUnitID(std::string);
+    int getZel();
+    void setZel(int);
+    int getExp();
+    void setExp(int);
+    int getSuccessType();
+    void setSuccessType(int);
+    int getBeforeLv();
+    void setBeforeLv(int);
+    int getAfterLv();
+    void setAfterLv(int);
+    int getBeforeExp();
+    void setBeforeExp(int);
+    int getAfterExp();
+    void setAfterExp(int);
+    int getBeforeSkillLv();
+    void setBeforeSkillLv(int);
+    int getAfterSkillLv();
+    void setAfterSkillLv(int);
+    int getBeforeExtraSkillLv();
+    void setBeforeExtraSkillLv(int);
+    int getAfterExtraSkillLv();
+    void setAfterExtraSkillLv(int);
+    std::string getLvupStatus();
+    void setLvupStatus(std::string);
+    std::string getParamUpState();
+    void setParamUpState(std::string);
+    std::string getBeforeLimitOverParam();
+    void setBeforeLimitOverParam(std::string);
+    std::string getAfterLimitOverParam();
+    void setAfterLimitOverParam(std::string);
+    int getBeforeEqpFrameID();
+    void setBeforeEqpFrameID(int);
+    int getAfterEqpFrameID();
+    void setAfterEqpFrameID(int);
+    int getBeforeEqpFrameID2();
+    void setBeforeEqpFrameID2(int);
+    int getAfterEqpFrameID2();
+    void setAfterEqpFrameID2(int);
+    int getBeforeFeBP();
+    void setBeforeFeBP(int);
+    int getAfterFeBP();
+    void setAfterFeBP(int);
+    std::string getBeforeFeInfo();
+    void setBeforeFeInfo(std::string);
+    std::string getAfterFeInfo();
+    void setAfterFeInfo(std::string);
+    void setBeforeMaxFeBP(int);
+    int getBeforeMaxFeBP();
+    void setAfterMaxFeBP(int);
+    int getAfterMaxFeBP();
+    int getBeforeDbbSkillLevel();
+    void setBeforeDbbSkillLevel(int);
+    int getAfterDbbSkillLevel();
+    void setAfterDbbSkillLevel(int);
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    std::string m_30;
+    SafeInt m_48;
+    SafeInt m_54;
+    SafeInt m_60;
+    SafeInt m_6c;
+    SafeInt m_78;
+    SafeInt m_84;
+    SafeInt m_90;
+    SafeInt m_9c;
+    SafeInt m_a8;
+    SafeInt m_b4;
+    SafeInt m_c0;
+    char _pcc[0x4];
+    std::string m_d0;
+    std::string m_e8;
+    std::string m_100;
+    std::string m_118;
+    int m_130;
+    int m_134;
+    int m_138;
+    int m_13c;
+    int m_140;
+    int m_144;
+    std::string m_148;
+    std::string m_160;
+    int m_178;
+    int m_17c;
+    int m_180;
+    int m_184;
+};

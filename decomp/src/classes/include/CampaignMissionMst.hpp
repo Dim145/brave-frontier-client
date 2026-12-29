@@ -1,0 +1,99 @@
+#pragma once
+// CampaignMissionMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class CampaignMissionMst : public cocos2d::CCObject {
+public:
+    CampaignMissionMst();
+    ~CampaignMissionMst();
+    std::string getMissionID();
+    void setMissionID(std::string);
+    std::string getMissionName();
+    void setMissionName(std::string);
+    int getQuestRank();
+    void setquestRank(int);
+    std::string getFrameImgName();
+    void setFrameImgName(std::string);
+    std::string getThumImgName();
+    void setThumImgName(std::string);
+    std::string getMapID();
+    void setMapID(std::string);
+    std::string getTimetabldID();
+    void setTimetabldID(std::string);
+    std::string getMapInitPoint();
+    void setMapInitPoint(std::string);
+    int getUseActionPoint();
+    void setUseActionPoint(int);
+    int getCostPercent();
+    void setCostPercent(int);
+    int getFixCost();
+    void setFixCost(int);
+    int getPtNum();
+    int getReservePtNum();
+    void setPtNum(int);
+    std::string getPtFixSet();
+    void setPtFixSet(std::string);
+    int getTimeLimit();
+    void setTimeLimit(int);
+    std::string getDescription();
+    void setDescription(std::string);
+    std::string getDescriptionWin();
+    void setDescriptionWin(std::string);
+    std::string getDescriptionLoss();
+    void setDescriptionLoss(std::string);
+    std::string getStartScript();
+    void setStartScript(std::string);
+    std::string getEndScript();
+    void setEndScript(std::string);
+    std::string getDungeonID();
+    void setDisporder(int);
+    int getDispOrder();
+    void setDungeonID(std::string);
+    std::string getFieldBgm();
+    void setFieldBgm(std::string);
+    void setReservePartyFlgDef(int);
+    int getReservePartyFlgDef();
+    void setReservePartyDispFlgDef(int);
+    int getReservePartyDispFlgDef();
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    std::string m_30;
+    int m_48;
+    char _p4c[0x4];
+    std::string m_50;
+    std::string m_68;
+    std::string m_80;
+    std::string m_98;
+    std::string m_b0;
+    int m_c8;
+    int m_cc;
+    int m_d0;
+    int m_d4;
+    std::string m_d8;
+    int m_f0;
+    char _pf4[0x4];
+    std::string m_f8;
+    bool m_110;
+    char _p111[0xf];
+    void* m_120;
+    bool m_128;
+    char _p129[0xf];
+    void* m_138;
+    std::string m_140;
+    std::string m_158;
+    std::string m_170;
+    int m_188;
+    char _p18c[0x4];
+    std::string m_190;
+    int m_1a8;
+    int m_1ac;
+};

@@ -1,0 +1,98 @@
+#pragma once
+// BattleUnitSkill: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class BattleUnitSkill : public cocos2d::CCObject {
+public:
+    BattleUnitSkill();
+    ~BattleUnitSkill();
+    bool isEnable();
+    std::string getSkillID();
+    void setSkillID(std::string);
+    std::string getSkillName();
+    void setSkillName(std::string);
+    int getRange();
+    void setRange(int);
+    int getTarget();
+    void setTarget(int);
+    std::string getEffectFrame();
+    void setEffectFrame(std::string);
+    std::string getDamageFrame();
+    void setDamageFrame(std::string);
+    int getWait();
+    void setWait(int);
+    int getActiveTurn();
+    void setActiveTurn(int);
+    std::string getProcessID();
+    void setProcessID(std::string);
+    std::string getProcessParam();
+    void setProcessParam(std::string);
+    std::string getDescription();
+    void setDescription(std::string);
+    std::string getTargetType();
+    void setTargetType(std::string);
+    std::string getTargetArea();
+    void setTargetArea(std::string);
+    int getBraveBurstCost();
+    void setBraveBurstCost(int);
+    int getDropCheckCnt();
+    void setDropCheckCnt(int);
+    void setStartFrame(std::string);
+    std::string getStartFrame();
+    int getProcessIDCnt();
+    int getProcessID(int);
+    std::string getParams(int);
+    std::string getEffectFrame(int);
+    std::string getDamageFrame(int);
+    int getTargetType(int);
+    int getTargetArea(int);
+    int getStartFrame(int);
+    int getMainTargetType();
+    int getMainTargetArea();
+    void setElement(int);
+    int getElement();
+    void setSkillLevel(int);
+    int getSkillLevel();
+    void setSkillNameDispFlg(bool);
+    bool getSkillNameDispFlg();
+    void setExtraFlg(bool);
+    bool isExtra();
+    void setUltimateFlg(bool);
+    bool isUltimate();
+    bool isNormal();
+    bool isDbb();
+    void setDbbFlg(bool);
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    std::string m_30;
+    SafeInt m_48;
+    SafeInt m_54;
+    int m_60;
+    char _p64[0x4];
+    std::string m_68;
+    std::string m_80;
+    int m_98;
+    int m_9c;
+    std::string m_a0;
+    std::string m_b8;
+    std::string m_d0;
+    std::string m_e8;
+    std::string m_100;
+    SafeInt m_118;
+    SafeInt m_124;
+    std::string m_130;
+    int m_148;
+    int m_14c;
+    bool m_150;
+    bool m_151;
+    bool m_152;
+};

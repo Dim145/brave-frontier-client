@@ -1,0 +1,12 @@
+# Functions of src/classes/ that are not identical to the game's: mangled name, then the reason.
+_ZN10BattleUnit11procCommandEiiNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEPS_S7_biS6_ 7 instructions out of 18,657
+_ZN14BattleUnitBuff12getShortDescEv same tests, in another order
+_ZN20MissionBattleManager15touchEndedChildEPN7cocos2d7CCTouchEPNS0_7CCEventE one instruction: the two terms of an "and" are swapped
+_ZN10BattleUnit12isPartsEnemyEv identical when it returns an int, but its callers use a bool
+_ZN11BattleParty25isUseOverDriveGageIncItemEv identical when it returns an int, but its callers use a bool
+_ZN14OptionTopScene12setSwitchBtnEiiiNSt6__ndk112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEES6_ identical only next to a neighbour that is not written here
+_ZN17UnitListBaseScene13setPageNumMaxEv written, not solved
+_ZN17UnitListBaseScene19setPageChangeButtonEiii written, not solved
+_ZN18PartyEditTopScene213setUnitStatusEiP13UserPartyDecki written, not solved
+_ZN18UnitEvoDetailScene5isEvoEv written, not solved
+_ZN23UnitDetailUserUnitSceneC1Ev same effect, in another order: identical only with wrong member types

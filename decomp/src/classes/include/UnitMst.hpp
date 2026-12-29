@@ -1,0 +1,259 @@
+#pragma once
+// UnitMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class UnitMst : public cocos2d::CCObject {
+public:
+    virtual int getOverDriveUpAtk() const; // 0x28
+    virtual void setOverDriveUpAtk(int); // 0x30
+    virtual int getOverDriveUpDef() const; // 0x38
+    virtual void setOverDriveUpDef(int); // 0x40
+    virtual int getOverDriveUpHeal() const; // 0x48
+    virtual void setOverDriveUpHeal(int); // 0x50
+    virtual int getOverDriveIncCost() const; // 0x58
+    virtual void setOverDriveIncCost(int); // 0x60
+    virtual std::string getCursorDispPos() const; // 0x68
+    virtual void setCursorDispPos(std::string); // 0x70
+    UnitMst();
+    ~UnitMst();
+    std::string getUnitID();
+    void setUnitID(std::string);
+    std::string getUnitName();
+    void setUnitName(std::string);
+    int getRare();
+    void setRare(int);
+    int getCost();
+    void setCost(int);
+    int getKind();
+    void setKind(int);
+    int getMaxLv();
+    void setMaxLv(int);
+    int getMinHp();
+    void setMinHp(int);
+    int getMaxHp();
+    void setMaxHp(int);
+    int getMinAtk();
+    void setMinAtk(int);
+    int getMaxAtk();
+    void setMaxAtk(int);
+    int getMinDef();
+    void setMinDef(int);
+    int getMaxDef();
+    void setMaxDef(int);
+    int getMinHel();
+    void setMinHel(int);
+    int getMaxHel();
+    void setMaxHel(int);
+    std::string getParamMax();
+    void setParamMax(std::string);
+    void parseParamMax(std::string const&);
+    int getExtHp() const;
+    int getExtAtk() const;
+    int getExtDef() const;
+    int getExtHel() const;
+    int getArousal();
+    void setArousal(int);
+    int getElement();
+    void setElement(int);
+    int getSex();
+    void setSex(int);
+    int getTribe();
+    void setTribe(int);
+    std::string getLeaderSkillID();
+    void setLeaderSkillID(std::string);
+    std::string getSkillID();
+    void setSkillID(std::string);
+    std::string getExtraSkillID();
+    void setExtraSkillID(std::string);
+    std::string getUltimateSkillID();
+    void setUltimateSkillID(std::string);
+    void setExtraPassiveSkillID(std::string);
+    std::string getExtraPassiveSkillID();
+    std::string getAnmCgg();
+    void setAnmCgg(std::string);
+    int getAmountSell();
+    void setAmountMix(int);
+    int getAmountMix();
+    void setAmountSell(int);
+    int getCautionType();
+    void setCautionType(int);
+    std::string getDescription();
+    void setDescription(std::string);
+    int getMoveSpeed();
+    void setMoveSpeed(int);
+    int getAttackMoveType();
+    void setAttackMoveType(int);
+    int getBackMoveType();
+    void setBackMoveType(int);
+    std::string getEffectFrame();
+    void setEffectFrame(std::string);
+    std::string getDamageFrame();
+    void setDamageFrame(std::string);
+    std::string getAiID();
+    void setAiID(std::string);
+    int getSkillMoveType();
+    void setSkillMoveType(int);
+    int getDropCheckCnt();
+    void setDropCheckCnt(int);
+    int getExpPatternID();
+    void setExpPatternID(int);
+    void setBadStateResists(std::string);
+    std::string getBadStateResists();
+    void setAdjustExp(int);
+    int getAdjustExp();
+    void setHomeImgPos(std::string);
+    std::string getHomeImgPos(int);
+    std::string getExtHomeImgPos();
+    void setDetailImgPos(std::string);
+    std::string getDetailImgPos(int);
+    std::string getExtDetailImgPos();
+    void setConfirmImgPos(std::string);
+    std::string getConfirmImgPos(int);
+    std::string getExtConfirmImgPos();
+    void setSummonImgPos(std::string);
+    std::string getSummonImgPosDef();
+    std::string getSummonImgPos(int);
+    std::string getExtSummonImgPos();
+    void setSkillCutinImgPos(std::string);
+    std::string getSkillCutinImgPosDef();
+    std::string getSkillCutinImgPos(int);
+    std::string getExtSkillCutinImgPos();
+    void setHpDispPos(std::string);
+    std::string getHpDispPos();
+    void setDispOrder(int);
+    int getDispOrder();
+    void setMoveOffset(std::string);
+    std::string getMoveOffset();
+    cocos2d::CCPoint getMoveOffsetPoint();
+    void setAtkStartVoiceFile1(std::string);
+    void setAtkStartVoiceFile2(std::string);
+    std::string getAtkStartVoiceFile1();
+    std::string getAtkStartVoiceFile2();
+    void setAtkVoiceFile1(std::string);
+    void setAtkVoiceFile2(std::string);
+    std::string getAtkVoiceFile1();
+    std::string getAtkVoiceFile2();
+    void setDamageVoiceFile(std::string);
+    std::string getDamageVoiceFile();
+    std::string getBbCutinVoiceFile();
+    void setBbCutinVoiceFile(std::string);
+    std::string getBbVoiceFile();
+    void setBbVoiceFile(std::string);
+    void setCategoryNo(int);
+    int getCategoryNo();
+    void setSkillUpAdjust(int);
+    int getSkillUpAdjust();
+    void setGettingType(int);
+    int getGettingType() const;
+    void setExtHomeImgPos(std::string);
+    void setExtDetailImgPos(std::string);
+    void setExtConfirmImgPos(std::string);
+    void setExtSummonImgPos(std::string);
+    void setExtSkillCutinImgPos(std::string);
+    void setDispDictFlg(int);
+    int getDispDictFlg();
+    int getRare(std::string);
+    // members
+    char _p15[0x3];
+    SafeInt m_18;
+    char _p24[0x4];
+    bool m_28;
+    char _p29[0xf];
+    void* m_38;
+    int m_40;
+    SafeInt m_44;
+    int m_50;
+    int m_54;
+    SafeInt m_58;
+    SafeInt m_64;
+    SafeInt m_70;
+    SafeInt m_7c;
+    SafeInt m_88;
+    SafeInt m_94;
+    SafeInt m_a0;
+    SafeInt m_ac;
+    std::string m_b8;
+    int m_d0;
+    int m_d4;
+    int m_d8;
+    int m_dc;
+    SafeInt m_e0;
+    int m_ec;
+    int m_f0;
+    int m_f4;
+    std::string m_f8;
+    std::string m_110;
+    std::string m_128;
+    bool m_140;
+    char _p141[0xf];
+    void* m_150;
+    bool m_158;
+    char _p159[0xf];
+    void* m_168;
+    std::string m_170;
+    SafeInt m_188;
+    SafeInt m_194;
+    int m_1a0;
+    char _p1a4[0x4];
+    bool m_1a8;
+    char _p1a9[0xf];
+    void* m_1b8;
+    int m_1c0;
+    int m_1c4;
+    int m_1c8;
+    int m_1cc;
+    std::string m_1d0;
+    std::string m_1e8;
+    std::string m_200;
+    SafeInt m_218;
+    int m_224;
+    std::string m_228;
+    SafeInt m_240;
+    char _p24c[0x4];
+    bool m_250;
+    char _p251[0xf];
+    void* m_260;
+    bool m_268;
+    char _p269[0xf];
+    void* m_278;
+    bool m_280;
+    char _p281[0xf];
+    void* m_290;
+    std::string m_298;
+    std::string m_2b0;
+    std::string m_2c8;
+    int m_2e0;
+    char _p2e4[0x4];
+    std::string m_2e8;
+    std::string m_300;
+    std::string m_318;
+    std::string m_330;
+    std::string m_348;
+    std::string m_360;
+    std::string m_378;
+    std::string m_390;
+    int m_3a8;
+    int m_3ac;
+    std::string m_3b0;
+    std::string m_3c8;
+    int m_3e0;
+    int m_3e4;
+    int m_3e8;
+    int m_3ec;
+    std::string m_3f0;
+    std::string m_408;
+    std::string m_420;
+    std::string m_438;
+    std::string m_450;
+    std::string m_468;
+    int m_480;
+    int m_484;
+};

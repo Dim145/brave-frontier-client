@@ -1,0 +1,108 @@
+#pragma once
+// ScrlObjectList: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class AutobattleSettingsLabelsScrlObject;
+class ScrlObject;
+class ScrlObjectListDelegate;
+class ScrlObjectList : public cocos2d::CCObject {
+public:
+    ScrlObjectList();
+    ~ScrlObjectList();
+    bool isOverAutoScrollInterval();
+    void setAccel(float);
+    void moveScrlX(float);
+    void touchEnded();
+    void autoScrollCountReset();
+    void update();
+    float setObjVisible();
+    void moveScrlY(float);
+    bool isScrlEnable();
+    cocos2d::CCSize getLisAreaSize();
+    cocos2d::CCSize getListDispAreaSize();
+    void scrlPosition(cocos2d::CCPoint);
+    float getBoundAccel(float, float);
+    void exitBound();
+    void setAutoScrollInterval(int);
+    void autoScrollOff();
+    float getListDispAreaLeft();
+    float getListDispAreaTop();
+    void setObjWidth(float);
+    float setObjHeight(float);
+    float getObjWidth();
+    float getObjHeight();
+    void setListPosition(float, float);
+    void setScrl(float, float);
+    void updateDispPosition(ScrlObject*);
+    void* getMaxDispX0bject();
+    float getListDispAreaRight();
+    void getMinXpos();
+    void* getMinDispX0bject();
+    void getMaxXpos();
+    void* getMaxDispY0bject();
+    float getListDispAreaBottom();
+    void getMinYpos();
+    void* getMinDispY0bject();
+    void getMaxYpos();
+    void addLayer(int);
+    void addObject(ScrlObject*);
+    void removeAllObjects();
+    int getCount();
+    void* getObject(int);
+    float getListX();
+    float getListY();
+    void setListDispWidth(float);
+    void setListDispHeight(float);
+    float getListDispWidth();
+    float getListDispHeight();
+    bool isScrlEnableLeft();
+    bool isScrlEnableRight();
+    float getScrlX();
+    float getScrlY();
+    void setPageScrlFlg(bool);
+    void setVertivalScrlFlg(bool);
+    float getAccel();
+    void setBrake(float);
+    void setLoop(bool);
+    void setBound(bool);
+    void setDelegate(ScrlObjectListDelegate*);
+    int getPageCount();
+    // members
+    char _p15[0x3];
+    void* m_18;
+    float m_20;
+    float m_24;
+    float m_28;
+    float m_2c;
+    float m_30;
+    float m_34;
+    float m_38;
+    float m_3c;
+    float m_40;
+    int m_44;
+    bool m_48;
+    bool m_49;
+    char _p4a[0x6];
+    bool m_50;
+    bool m_51;
+    bool m_52;
+    char _p53[0x1];
+    float m_54;
+    bool m_58;
+    bool m_59;
+    char _p5a[0x2];
+    float m_5c;
+    int m_60;
+    int m_64;
+    int m_68;
+    char _p6c[0x4];
+    void* m_70;
+};

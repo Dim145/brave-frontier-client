@@ -1,0 +1,137 @@
+#pragma once
+// GuildGuardianPartMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class GuildGuardianPartMst : public cocos2d::CCObject {
+public:
+    GuildGuardianPartMst();
+    ~GuildGuardianPartMst();
+    int getGuardPartID();
+    void setGuardPartID(int);
+    int getGuardGroupID();
+    void setGuardGroupID(int);
+    int getMainBodyFlg();
+    void setMainBodyFlg(int);
+    std::string getGuardPartName();
+    std::string getDescription();
+    int getRare();
+    void setRare(int);
+    int getSex();
+    void setSex(int);
+    int getSeries();
+    void setSeries(int);
+    int getTribe();
+    void setTribe(int);
+    int getKind();
+    void setKind(int);
+    int getElement();
+    void setElement(int);
+    std::string getEffectFrame();
+    void setEffectFrame(std::string);
+    std::string getDamageFrame();
+    void setDamageFrame(std::string);
+    int getMoveSpeed();
+    void setMoveSpeed(int);
+    int getActionMoveType();
+    void setAttackMoveType(int);
+    int getBackMoveType();
+    void setBackMoveType(int);
+    int getSkillMoveType();
+    void setSkillMoveType(int);
+    std::string getMoveOffset();
+    void setMoveOffset(std::string);
+    std::string getAiID();
+    void setAiID(std::string);
+    int getDispOrder();
+    void setDispOrder(int);
+    std::string getImgAnime();
+    void setImgAnime(std::string);
+    std::string getImgCgg();
+    void setImgCgg(std::string);
+    std::string getImgCgs();
+    void setImgCgs(std::string);
+    std::string getImgCgsAtk();
+    void setImgCgsAtk(std::string);
+    float getImgScale();
+    void setImgScale(float);
+    std::string getDetailImgPos(int);
+    void setDetailImgPos(std::string);
+    std::string getHpDispPos();
+    void setHpDispPos(std::string);
+    std::string getCursorDispPos();
+    void setCursorDispPos(std::string);
+    std::string getPosition();
+    void setPosition(std::string);
+    int getAdjustExp();
+    void setAdjustExp(int);
+    std::string getPassiveSkills();
+    void setPassiveSkills(std::string);
+    std::string getTargetArea();
+    void setTargetArea(std::string);
+    int getZOrder();
+    void setZOrder(int);
+    int getMaxActCnt();
+    void setMaxActCnt(int);
+    int getMinActCnt();
+    void setMinActCnt(int);
+    float getActRate();
+    void setActRate(float);
+    int getResistGroup();
+    void setResistGroup(int);
+    int getDropCheckCount();
+    void setDropCheckCount(int);
+    // members
+    char _p15[0x3];
+    int m_18;
+    int m_1c;
+    bool m_20;
+    char _p21[0xf];
+    void* m_30;
+    bool m_38;
+    char _p39[0x3];
+    int m_3c;
+    int m_40;
+    int m_44;
+    int m_48;
+    int m_4c;
+    int m_50;
+    char _p54[0x4];
+    std::string m_58;
+    std::string m_70;
+    int m_88;
+    int m_8c;
+    int m_90;
+    int m_94;
+    std::string m_98;
+    std::string m_b0;
+    int m_c8;
+    char _pcc[0x4];
+    std::string m_d0;
+    std::string m_e8;
+    std::string m_100;
+    std::string m_118;
+    float m_130;
+    char _p134[0x4];
+    std::string m_138;
+    std::string m_150;
+    std::string m_168;
+    std::string m_180;
+    int m_198;
+    char _p19c[0x4];
+    std::string m_1a0;
+    std::string m_1b8;
+    int m_1d0;
+    int m_1d4;
+    int m_1d8;
+    float m_1dc;
+    int m_1e0;
+    int m_1e4;
+};

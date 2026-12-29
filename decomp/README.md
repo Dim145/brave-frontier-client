@@ -46,6 +46,7 @@ scripts/vtable.sh <mangled class>            # entries of a vtable, with their o
 scripts/verify.sh src/X.cpp [-- --sym S --diff]   # compile and compare
 BF_OUTPUT=<directory> scripts/ghidra.sh quick <list>     # C pseudo-code, without analysis (6 min)
 BF_OUTPUT=<directory> scripts/library.sh   # libbfdecomp.so, functions put into the game
+scripts/classes.sh                           # compile and compare every whole class (src/classes/)
 scripts/decomp.sh aarch64-linux-android-c++filt <symbol>   # demangle a name
 ```
 
@@ -126,7 +127,8 @@ Results of the pilot (November 2026), each function re-checked by `verify.sh`:
 
 | Path | Contents |
 |---|---|
-| `src/` | decompiled functions and headers of the game's classes (`src/<batch>/`: batches of the C5 and DP1 pilots; `src/autogen/`: functions written by rule) |
+| `src/` | decompiled functions and headers of the game's classes (`src/classes/`: whole classes; `src/<batch>/`: batches of the C5 and DP1 pilots; `src/autogen/`: functions written by rule) |
+| `tools/classes.py`, `tools/constants.py` | control of the whole classes: functions, constants, vtables, link |
 | `tools/bfelf.py` | reading of `libgame.so`: symbols, PLT, GOT, strings |
 | `tools/compare.py` | function-by-function comparison |
 | `tools/disas.py`, `tools/inventory.py`, `tools/vtable.py` | annotated disassembly, inventory, vtables |
@@ -137,6 +139,12 @@ Results of the pilot (November 2026), each function re-checked by `verify.sh`:
 | `tools/shapes.py` | groups the game's functions by normalised instruction sequence ("shape") |
 | `tools/autogen.py`, `tools/autogen-internal.sh` | trivial functions written by rule, without an agent (DP1) |
 | `tools/cards.py` | compact work cards for agents: disassembly with readable names, callees, nearest neighbours (DP1) |
+
+## Whole classes (December 2026)
+
+`src/classes/` holds 70 classes as real source files: the battle engine, the unit and squad screens,
+and a few other screens. They share one set of headers, compile whole and link together. State, trials
+in the game and conventions: [src/classes/README.md](src/classes/README.md).
 
 ## Lean pipeline (DP1 pilot, December 2026)
 

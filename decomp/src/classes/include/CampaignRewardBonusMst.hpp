@@ -1,0 +1,62 @@
+#pragma once
+// CampaignRewardBonusMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class CampaignRewardBonusMst : public cocos2d::CCNode {
+public:
+    virtual ~CampaignRewardBonusMst();
+    CampaignRewardBonusMst();
+    std::string getRewardID();
+    void setRewardID(std::string);
+    std::string getMissionID();
+    void setMissionID(std::string);
+    int getInitFlag();
+    void setInitFlag(int);
+    int getAttainment();
+    void setAttainment(int);
+    int getRewardType();
+    void setRewardType(int);
+    std::string getRewardFlg();
+    void setRewardFlg(std::string);
+    int getPresentType();
+    void setPresentType(int);
+    std::string getTargetID();
+    void setTargetID(std::string);
+    int getTargetCnt();
+    void setTargetCnt(int);
+    std::string getTargetParam();
+    void setTargetParam(std::string);
+    std::string getMessage();
+    void setMessage(std::string);
+    std::string getTxtCnd();
+    void setTxtCnd(std::string);
+    // members
+    char _p15c[0x4];
+    std::string m_160;
+    std::string m_178;
+    int m_190;
+    int m_194;
+    int m_198;
+    char _p19c[0x4];
+    std::string m_1a0;
+    int m_1b8;
+    char _p1bc[0x4];
+    std::string m_1c0;
+    int m_1d8;
+    char _p1dc[0x4];
+    std::string m_1e0;
+    bool m_1f8;
+    char _p1f9[0xf];
+    void* m_208;
+    bool m_210;
+    char _p211[0xf];
+    void* m_220;
+};

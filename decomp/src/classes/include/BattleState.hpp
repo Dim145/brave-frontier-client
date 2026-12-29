@@ -1,0 +1,182 @@
+#pragma once
+// BattleState: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class BattleManager;
+class BattleParty;
+class EnemyParty;
+class MissionBattleManager;
+class MissionScene;
+class ReinforcementInfo;
+class SummonerReinforcementInfo;
+class TreasureMst;
+class BattleState : public cocos2d::CCObject {
+public:
+    virtual int getSparckCnt() const; // 0x28
+    virtual void setSparckCnt(int); // 0x30
+    static BattleState* shared();
+    BattleState();
+    ~BattleState();
+    int getBattleGroupID();
+    void setBattleGroupID(int);
+    int getBattleOrder();
+    int decode(int);
+    void setBattleOrder(int);
+    int encode(int);
+    void incBattleOrder(int);
+    BattleParty* getPlayerParty();
+    void* getPlayerUnit(std::string, std::string);
+    BattleParty* getEnemyParty();
+    EnemyParty* getMonsterParty();
+    BattleParty* getFieldParty();
+    BattleManager* getBattleManager();
+    void setBattleManager(BattleManager*);
+    void setBattleManagerEvacuation();
+    MissionBattleManager* getMissionBattleManager();
+    BattleManager* getArenaBattleManager();
+    BattleManager* getColosseumBattleFrontManager();
+    void* getColosseumBattleLaterManager();
+    BattleManager* getSandbagBattleManager();
+    BattleManager* getVortexArenaBattleManager();
+    bool isMyTurn(int);
+    bool isPlayerTurn();
+    bool isFieldATMove();
+    void setFieldATMove(bool);
+    void removeAllTreasureList();
+    void addTreasure(TreasureMst*);
+    void* getTreasureList();
+    double setArenaResult(int);
+    int getArenaResult();
+    void setReinforcementInfo(ReinforcementInfo*);
+    void* getReinforcementInfo();
+    void setSummonerReinforcementInfo(SummonerReinforcementInfo*);
+    void* getSummonerReinforcementInfo();
+    bool isPlayAreana();
+    bool isPlayMission();
+    bool isPlayNormalMission();
+    bool isPlayRaidMission();
+    bool isPlayChallengeMission();
+    bool isPlayCampaignMission();
+    bool isPlayTrialMission();
+    bool isPlayNewTrial();
+    bool isPlayGuildRaidMission();
+    void isPlayVortexArena();
+    void setNormalChallengeMissionFlg(bool);
+    bool isPlayNormalChallengeMission();
+    void setSPChallengeMissionFlg(bool);
+    bool isPlaySPChallengeMission();
+    void setFrontierGateFlg(bool);
+    bool isFrontierGate();
+    void setSandbagFlg(bool);
+    bool isSandbag();
+    void setEp3ModeFlg(bool);
+    bool isEp3Mode();
+    void setEp3TrialModeFlg(bool);
+    bool isEp3TrialMode();
+    bool isFGPlus();
+    void setTrialMissionFlg(bool);
+    void setNewTrialFlg(bool);
+    void setRaidMissionFlg(bool);
+    bool isPlayChallengeArena();
+    MissionScene* setRandomSeed(int);
+    int getRandomSeed();
+    void setChallengeItemSetID(std::string);
+    std::string getChallengeItemSetID();
+    bool isRaidBossBattle();
+    int getRaidQuestTime();
+    void setRaidEnemyTurnTime(int);
+    int getRaidEnemyNowTurnTime();
+    int getRaidEnemyBackTurnTime();
+    void setChangePartyPositionFlg(bool);
+    bool getChangePartyPositionFlg();
+    void setRaidPartyInfoDispFlg(bool);
+    bool getRaidPartyInfoDispFlg();
+    void setAutoBattleFlg(bool);
+    bool isAutoBattle();
+    void setPouseFlg(bool);
+    bool isPouseBattle();
+    void setCampaignGroupID(std::string);
+    std::string getCampaignGroupID();
+    void setCampaignPointNum(int);
+    int getCampaignPointNum();
+    void setChangeBgImg(std::string);
+    void setChangeBgm(std::string);
+    void setChangeBgEffect(std::string);
+    std::string getChangeBgImg();
+    std::string getChangeBgm();
+    std::string getChangeBgEffect();
+    void incSparkCnt(int);
+    void setChallengeFixPt(std::string);
+    std::string getChallengeFixPt();
+    void setNormalMissionFixPt(std::string);
+    std::string getNormalMissionFixPt();
+    void setRestartTurnCnt(int);
+    int getRestartTurnCnt();
+    void setGuildRaidMissionFlg(bool);
+    bool isGuildRaidBossBattle();
+    void setFGPlusFlg(bool);
+    void setWasBattleDisconnect(bool);
+    bool getWasBattleDisconnect();
+    void useArenaFixedSetting() const;
+    std::string getArenaFixedSettingKey() const;
+    bool isArenaPVP() const;
+    void resetBattleState();
+    // members
+    char _p15[0x3];
+    int m_18;
+    char _p1c[0x4];
+    int m_20;
+    char _p24[0x14];
+    BattleManager* m_38;
+    void* m_40;
+    void* m_48;
+    int m_50;
+    char _p54[0x4];
+    void* m_58;
+    void* m_60;
+    bool m_68;
+    bool m_69;
+    bool m_6a;
+    bool m_6b;
+    bool m_6c;
+    bool m_6d;
+    bool m_6e;
+    bool m_6f;
+    bool m_70;
+    char _p71[0x3];
+    int m_74;
+    std::string m_78;
+    int m_90;
+    bool m_94;
+    bool m_95;
+    bool m_96;
+    bool m_97;
+    int m_98;
+    int m_9c;
+    int m_a0;
+    char _pa4[0x4];
+    std::string m_a8;
+    int m_c0;
+    char _pc4[0x4];
+    std::string m_c8;
+    std::string m_e0;
+    std::string m_f8;
+    int m_110;
+    char _p114[0x4];
+    std::string m_118;
+    std::string m_130;
+    bool m_148;
+    char _p149[0x3];
+    int m_14c;
+    bool m_150;
+    bool m_151;
+    bool m_152;
+};

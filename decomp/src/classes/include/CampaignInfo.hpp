@@ -1,0 +1,142 @@
+#pragma once
+// CampaignInfo: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class BattlePartyPassiveList;
+class CampaignMissionInfo;
+class CampaignMissionMst;
+class DungeonMst;
+class CampaignInfo : public cocos2d::CCObject {
+public:
+    static CampaignInfo* shared();
+    CampaignInfo();
+    void initDataMission();
+    void fieldInit();
+    ~CampaignInfo();
+    bool isMission();
+    void setIsMission(bool);
+    bool isMissionBattle();
+    void setIsMissionBattle(bool);
+    bool isSuspendCheque();
+    void setSuspendCheque(bool);
+    bool getNewMissionFlg();
+    void setNewMissionFlg(bool);
+    int getNowScene();
+    double setNowScene(int);
+    std::string getSelectAreaID();
+    void setSelectAreaID(std::string);
+    int getCallBaclScene();
+    void setCallBackScene(int);
+    DungeonMst* getDungeonMst();
+    void setDungeonMst(DungeonMst*);
+    CampaignMissionMst* getMissionMst();
+    void setMissionMst(CampaignMissionMst*);
+    void setReservePartyFlg(int);
+    void setReservePartyDispFlg(int);
+    int getMaxCost();
+    void setMaxCost(CampaignMissionMst*);
+    void* getMissionInfoList();
+    void setMissionInfoList(cocos2d::CCMutableArray<CampaignMissionInfo*>*);
+    std::string getSelectFriend(int);
+    bool isReserveUseQuest();
+    int getReservePartyEditDeckIndex();
+    void setSelectFriend(int, std::string);
+    void initSelectFriend();
+    std::string getSelectGuestFriend(int);
+    void setSelectGuestFriend(int, std::string);
+    int getSelectGuestFriendNum();
+    std::string getSaveData();
+    void setLoadData(std::string);
+    void cameraInit();
+    void partyPassiveListRelease(int);
+    void setPartyPassiveList(BattlePartyPassiveList*, int);
+    void* getPartyPassiveList(int);
+    void fieldDeckExplainSet(int);
+    bool isFieldDeckExplain();
+    void startSamSet(int);
+    bool isStartSam();
+    void cameraMoveInit();
+    cocos2d::CCPoint getCameraPos();
+    const std::string& setCameraPos(cocos2d::CCPoint);
+    cocos2d::CCPoint getCameraMove();
+    const std::string& setCameraMove(cocos2d::CCPoint);
+    bool isCameraInit();
+    std::string getPermitPoint();
+    void setPermitPoint(std::string);
+    std::string getNewPointKey();
+    void setNewPointKey(std::string);
+    std::string getPermitRoot();
+    void setPermitRoot(std::string);
+    std::string getNewRouteKey();
+    void setNewRouteKey(std::string);
+    std::string getBlockRouteKey();
+    void setBlockRouteKey(std::string);
+    void setBattleType(int);
+    int getBattleType();
+    void setBattleMember(std::string);
+    std::string getBattleMember();
+    void setFieldBlack(bool);
+    bool getFieldBlack();
+    void setFieldBgmNg(bool);
+    bool getFieldBgmNg();
+    void setReservePartyEditDeckNo();
+    int getReservePartyFlg();
+    int getReservePartyDispFlg();
+    bool isReservePartyShow();
+    bool isShowReservePartyAndReserveIndex(int);
+    bool isShowReservePartyAndReserveHoldNo(int);
+    bool isUseReserveAndReserveIndex(int);
+    // members
+    bool m_15;
+    bool m_16;
+    bool m_17;
+    bool m_18;
+    char _p19[0x3];
+    int m_1c;
+    std::string m_20;
+    void* m_38;
+    void* m_40;
+    void* m_48;
+    void* m_50;
+    char _p58[0x18];
+    double m_70;
+    char _p78[0x18];
+    void* m_90;
+    std::string m_98;
+    std::string m_b0;
+    std::string m_c8;
+    std::string m_e0;
+    std::string m_f8;
+    void* m_110;
+    CampaignMissionMst* m_118;
+    void* m_120;
+    int m_128;
+    int m_12c;
+    std::string m_130;
+    std::string m_148;
+    std::string m_160;
+    std::string m_178;
+    std::string m_190;
+    std::string m_1a8;
+    std::string m_1c0;
+    std::string m_1d8;
+    bool m_1f0;
+    bool m_1f1;
+    char _p1f2[0x2];
+    int m_1f4;
+    std::string m_1f8;
+    bool m_210;
+    bool m_211;
+    char _p212[0x2];
+    int m_214;
+    int m_218;
+    int m_21c;
+};

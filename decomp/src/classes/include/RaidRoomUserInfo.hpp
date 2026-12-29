@@ -1,0 +1,73 @@
+#pragma once
+// RaidRoomUserInfo: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class RaidRoomUserInfo : public cocos2d::CCObject {
+public:
+    RaidRoomUserInfo();
+    ~RaidRoomUserInfo();
+    std::string getRoomID();
+    void setRoomID(std::string);
+    std::string getUserID();
+    void setUserID(std::string);
+    int getReadyInfo();
+    void setReadyInfo(int);
+    std::string getUserName();
+    void setUserName(std::string);
+    std::string getLeaderUnitID();
+    void setLeaderUnitID(std::string);
+    int getUnitImgType();
+    void setUnitImgType(int);
+    int getUserRC();
+    void setUserRC(int);
+    int getUserLv();
+    void setUserLv(int);
+    int getUserAubeNum();
+    void setUserAubeNum(int);
+    int getMissionStatus();
+    void setMissionStatus(int);
+    std::string getCurrentRoomMissionID();
+    void setCurrentRoomMissionID(std::string);
+    int getKickedFlg();
+    void setKickedFlg(int);
+    int getActiveStatus();
+    void setActiveStatus(int);
+    int getSortieFlg();
+    void setSortieFlg(int);
+    std::string getMissionID();
+    void setMissionID(std::string);
+    int getUserDrawID();
+    void setUserDrawID(int);
+    int getGuildID();
+    void setGuildID(int);
+    void* clone();
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    std::string m_30;
+    int m_48;
+    char _p4c[0x4];
+    std::string m_50;
+    std::string m_68;
+    int m_80;
+    int m_84;
+    int m_88;
+    int m_8c;
+    int m_90;
+    char _p94[0x4];
+    std::string m_98;
+    void* m_b0;
+    int m_b8;
+    char _pbc[0x4];
+    std::string m_c0;
+    int m_d8;
+    int m_dc;
+};

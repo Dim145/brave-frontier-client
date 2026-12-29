@@ -1,0 +1,311 @@
+#pragma once
+// DefineMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class DefineMst : public cocos2d::CCNode {
+public:
+    virtual int getDefaultOverDriveGageLimit() const; // 0x228
+    virtual void setDefaultOverDriveGageLimit(int); // 0x230
+    virtual int getIncOverDriveGageLimit() const; // 0x238
+    virtual void setIncOverDriveGageLimit(int); // 0x240
+    virtual int getMaxOverDriveGageLimit() const; // 0x248
+    virtual void setMaxOverDriveGageLimit(int); // 0x250
+    virtual int getOverDriveContinueTurn() const; // 0x258
+    virtual void setOverDriveContinueTurn(int); // 0x260
+    virtual int getIncOverDriveGageAttack() const; // 0x268
+    virtual void setIncOverDriveGageAttack(int); // 0x270
+    virtual int getIncOverDriveGageSkill() const; // 0x278
+    virtual void setIncOverDriveGageSkill(int); // 0x280
+    virtual int getIncOverDriveGageExtraSkill() const; // 0x288
+    virtual void setIncOverDriveGageExtraSkill(int); // 0x290
+    virtual int getIncOverDriveGageTurn() const; // 0x298
+    virtual void setIncOverDriveGageTurn(int); // 0x2a0
+    virtual int getIncOverDriveGageStrongAttack() const; // 0x2a8
+    virtual void setIncOverDriveGageStrongAttack(int); // 0x2b0
+    static DefineMst* shared();
+    DefineMst();
+    ~DefineMst();
+    int getMaxZel();
+    void setMaxZel(int);
+    int getMaxKarma();
+    void setMaxKarma(int);
+    int getMaxFriendPoint();
+    void setMaxFriendPoint(int);
+    int getMaxTeamLv();
+    void setMaxTeamLv(int);
+    int getArenaMaxRank();
+    int getArenaLoopMaxRank();
+    void setArenaMaxRank(int);
+    int getMaxUnitCnt();
+    void setMaxUnitCnt(int);
+    int getMaxWarehouseCnt();
+    void setMaxWarehouseCnt(int);
+    int getDefaultUnitCnt();
+    void setDefaultUnitCnt(int);
+    int getDefaultWarehouseCnt();
+    void setDefaultWarehouseCnt(int);
+    int getFriendPointReinFriend();
+    void setFriendPointReinFriend(int);
+    float getFriendPointReinFriendRate();
+    void setFriendPointReinFriendRate(float);
+    int getFriendPointReinFriendMy();
+    void setFriendPointReinFriendMy(int);
+    float getFriendPointReinFriendMyRate();
+    void setFriendPointReinFriendMyRate(float);
+    int getFriendPointReinOther();
+    void setFriendPointReinOther(int);
+    float getFriendPointReinOtherRate();
+    void setFriendPointReinOtherRate(float);
+    int getFriendPointReinOtherMy();
+    void setFriendPointReinOtherMy(int);
+    float getFriendPointReinOtherMyRate();
+    void setFriendPointReinOtherMyRate(float);
+    int getPermitInvitation();
+    void setPermitInvitation(int);
+    int getExtPlusMaxCnt();
+    void setExtPlusMaxCnt(int);
+    int getActionPointHealCnt();
+    void setActionPointHealCnt(int);
+    int getFightPointHealCnt();
+    void setFightPointHealCnt(int);
+    int getUnitBoxExtCnt();
+    void setUnitBoxExtCnt(int);
+    int getItemBoxExtCnt();
+    void setItemBoxExtCnt(int);
+    void setContinuDiaCnt(int);
+    int getContinuDiaCnt();
+    void setInitialUnit(std::string);
+    std::string getInitialUnit();
+    void setTutorialDungeonID(std::string);
+    std::string getTutorialDungeonID();
+    void setRecoverTimeAction(int);
+    int getRecoverTimeAction();
+    void setRecoverTimeFight(int);
+    int getRecoverTimeFight();
+    void setArenaBattleTimeLimit(int);
+    int getArenaBattleTimeLimit();
+    void setArenaNeedMissionID(std::string);
+    std::string getArenaNeedMissionID();
+    void setMaxPartyDeckCnt(int);
+    int getMaxPartyDeckCnt();
+    void setLoadFlg(bool);
+    bool getLoadFlg();
+    void setArenaTutoNpcInfo(std::string);
+    std::string getArenaTutoNpcInfo();
+    void setVerifyFlg(int);
+    int getVerifyFlg();
+    void setUnitMixGreatExpRate(float);
+    float getUnitMixGreatExpRate();
+    void setUnitMixSuperExpRate(float);
+    float getUnitMixSuperExpRate();
+    void setRecoverTimeFrohun(int);
+    int getRecoverTimeFrohun();
+    void setMaxfrohunP(int);
+    int getMaxfrohunP();
+    void setRecoverTimeRaid(int);
+    int getRecoverTimeRaid();
+    void setMaxRaidP(int);
+    int getMaxRaidP();
+    void setRaidBagCnt(int);
+    int getRaidBagCnt();
+    void setFriendExtCnt(int);
+    int getFriendExtCnt();
+    void setMedalMaxNum(int);
+    int getMedalMaxNum();
+    void setCampaignFlg(int);
+    int getCampaignFlg();
+    void setMaxAchievePoint(int);
+    int getMaxAchievePoint();
+    void setZelPerAchievePoint(int);
+    int getZelPerAchievePoint();
+    void setKarmaPerAchievePoint(int);
+    int getKarmaPerAchievePoint();
+    void setMaxAchievePointZelPerDay(int);
+    int getMaxAchievePointZelPerDay();
+    void setMaxAchievePointKarmaPerDay(int);
+    int getMaxAchievePointKarmaPerDay();
+    void setMaxAchievePointUnitPerDay(int);
+    int getMaxAchievePointUnitPerDay();
+    void setMaxAchievePointItemPerDay(int);
+    int getMaxAchievePointItemPerDay();
+    void setMaxAchievementChallengeAcceptCnt(int);
+    int getMaxAchievementChallengeAcceptCnt();
+    void setMaxAchievementRecordChallengeAcceptCnt(int);
+    int getMaxAchievementRecordChallengeAcceptCnt();
+    void setTutoGachaID(std::string);
+    std::string getTutoGachaID();
+    void setColosseumShopTicket(int);
+    int getColosseumShopTicket();
+    void setMaxColosseumTicket(int);
+    int getMaxColosseumTicket();
+    void setMaxCBP(int);
+    int getMaxCBP();
+    void setFeParams(std::string);
+    int getFeInfoSpark();
+    int getFeInfoTurn();
+    int getFeInfoAtkUP();
+    int getFeInfoDefUP();
+    int getFeInfoHelUP();
+    int getFeInfoOD();
+    int getFeInfoDamageGuard();
+    void parseOverDriveParam(std::string);
+    void setResetFeSkillDiaCnt(int);
+    int getResetFeSkillDiaCnt();
+    void setMaxBlackListCnt(int);
+    int getMaxBlackListCnt();
+    void setInitSummonerArmID(std::string);
+    std::string getInitSummonerArmID();
+    void setMaxSummonerSP(int);
+    int getMaxSummonerSP();
+    void setMaxSummonerFriendPoint(int);
+    int getMaxSummonerFriendPoint();
+    void setRecoverTimeMulti(int);
+    int getRecoverTimeMulti();
+    void setMaxMultiP(int);
+    int getMaxMultiP();
+    void setEggUnit(std::string);
+    std::string getEggUnit();
+    void setDBBCrystalValues(std::string);
+    int getDBBCrystalValueIntervalTurn();
+    int getDBBCrystalValueIntervalTurnCrystal();
+    int getDBBCrystalValueOverDriveCrystalRate();
+    int getDBBCrystalValueUBBCrystal();
+    int getDBBCrystalValueMaxUBBActivationPerTurn();
+    float getDBBCrystalValueOverdriveModifierUBB();
+    float getDBBCrystalValueOverdriveModifierBBSBB();
+    void setDBBFixedSettingValues(std::string);
+    int getDBBFixedSettingsShardBoostStartTurnDelay(int);
+    void setActionPointRecoverFixed(int);
+    int getActionPointRecoverFixed();
+    void setActionPointThreshold(int);
+    int getActionPointThreshold();
+    // members
+    char _p15c[0x4];
+    std::string m_160;
+    SafeInt m_178;
+    SafeInt m_184;
+    SafeInt m_190;
+    int m_19c;
+    int m_1a0;
+    int m_1a4;
+    int m_1a8;
+    int m_1ac;
+    int m_1b0;
+    SafeInt m_1b4;
+    float m_1c0;
+    bool m_1c4;
+    char _p1c5[0x3];
+    float m_1c8;
+    SafeInt m_1cc;
+    float m_1d8;
+    bool m_1dc;
+    char _p1dd[0x3];
+    float m_1e0;
+    SafeInt m_1e4;
+    float m_1f0;
+    bool m_1f4;
+    char _p1f5[0x3];
+    float m_1f8;
+    SafeInt m_1fc;
+    float m_208;
+    bool m_20c;
+    char _p20d[0x3];
+    float m_210;
+    SafeInt m_214;
+    SafeInt m_220;
+    SafeInt m_22c;
+    SafeInt m_238;
+    SafeInt m_244;
+    int m_250;
+    SafeInt m_254;
+    std::string m_260;
+    std::string m_278;
+    int m_290;
+    int m_294;
+    int m_298;
+    char _p29c[0x4];
+    std::string m_2a0;
+    int m_2b8;
+    bool m_2bc;
+    char _p2bd[0x3];
+    std::string m_2c0;
+    int m_2d8;
+    float m_2dc;
+    bool m_2e0;
+    char _p2e1[0x3];
+    float m_2e4;
+    float m_2e8;
+    bool m_2ec;
+    char _p2ed[0x3];
+    float m_2f0;
+    SafeInt m_2f4;
+    SafeInt m_300;
+    SafeInt m_30c;
+    SafeInt m_318;
+    int m_324;
+    int m_328;
+    int m_32c;
+    int m_330;
+    int m_334;
+    int m_338;
+    int m_33c;
+    int m_340;
+    int m_344;
+    int m_348;
+    int m_34c;
+    int m_350;
+    int m_354;
+    std::string m_358;
+    int m_370;
+    int m_374;
+    int m_378;
+    char _p37c[0x4];
+    bool m_380;
+    char _p381[0x7];
+    void* m_388;
+    void* m_390;
+    int m_398;
+    int m_39c;
+    int m_3a0;
+    int m_3a4;
+    int m_3a8;
+    int m_3ac;
+    int m_3b0;
+    int m_3b4;
+    int m_3b8;
+    char _p3bc[0x4];
+    std::string m_3c0;
+    int m_3d8;
+    int m_3dc;
+    int m_3e0;
+    int m_3e4;
+    int m_3e8;
+    int m_3ec;
+    int m_3f0;
+    int m_3f4;
+    int m_3f8;
+    int m_3fc;
+    int m_400;
+    int m_404;
+    int m_408;
+    int m_40c;
+    int m_410;
+    int m_414;
+    int m_418;
+    int m_41c;
+    float m_420;
+    float m_424;
+    void* m_428;
+    void* m_430;
+    char _p438[0x8];
+    int m_440;
+    int m_444;
+};

@@ -1,0 +1,92 @@
+#pragma once
+// UnitSkillMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class UnitSkillMst : public cocos2d::CCObject {
+public:
+    UnitSkillMst();
+    ~UnitSkillMst();
+    std::string getSkillID();
+    void setSkillID(std::string);
+    std::string getSkillName();
+    void setSkillName(std::string);
+    std::string getProcessID();
+    void setProcessID(std::string);
+    int getSkillType();
+    void setSkillType(int);
+    int getSkillRank();
+    void setSkillRank(int);
+    int getRange();
+    void setRange(int);
+    std::string getEffectFrame();
+    void setEffectFrame(std::string);
+    std::string getDamageFrame();
+    void setDamageFrame(std::string);
+    int getWait();
+    void setWait(int);
+    std::string getDescription();
+    void setDescription(std::string);
+    std::string getTargetType();
+    void setTargetType(std::string);
+    std::string getTargetArea();
+    void setTargetArea(std::string);
+    int getDropCheckCnt();
+    void setDropCheckCnt(int);
+    void setStartFrame(std::string);
+    std::string getStartFrame();
+    void setElement(int);
+    int getElement();
+    void setMoveFlg(bool);
+    bool getMoveFLg();
+    void setAtkMotionFlg(bool);
+    bool getAtkMotionFLg();
+    void setNamDispFrame(int);
+    int getNameDispFrame();
+    void setLogType(int);
+    bool getLogType();
+    void parseLogInfo(std::string);
+    std::string getLogUnitID();
+    int getLogElement();
+    std::string getLogUnitName();
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    bool m_30;
+    char _p31[0xf];
+    void* m_40;
+    std::string m_48;
+    int m_60;
+    int m_64;
+    int m_68;
+    char _p6c[0x4];
+    std::string m_70;
+    std::string m_88;
+    std::string m_a0;
+    int m_b8;
+    char _pbc[0x4];
+    bool m_c0;
+    char _pc1[0xf];
+    void* m_d0;
+    std::string m_d8;
+    std::string m_f0;
+    int m_108;
+    int m_10c;
+    bool m_110;
+    bool m_111;
+    char _p112[0x2];
+    int m_114;
+    int m_118;
+    char _p11c[0x4];
+    std::string m_120;
+    int m_138;
+    char _p13c[0x4];
+    std::string m_140;
+};

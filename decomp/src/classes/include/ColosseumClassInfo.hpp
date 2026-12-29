@@ -1,0 +1,76 @@
+#pragma once
+// ColosseumClassInfo: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class ColosseumClassInfo : public cocos2d::CCObject {
+public:
+    ColosseumClassInfo();
+    ~ColosseumClassInfo();
+    std::string getClassID();
+    void setClassID(std::string);
+    int getCurrentPosition();
+    void setCurrentPosition(int);
+    std::string getAtkPartyInfo();
+    void setAtkPartyInfo(std::string);
+    std::string getDefpartyInfo();
+    void setDefpartyInfo(std::string);
+    std::string getUserUnitInfo();
+    void setUserUnitInfo(std::string);
+    std::string getAtkFormationID();
+    void setAtkFormationID(std::string);
+    std::string getAtkSupportID();
+    void setAtkSupportID(std::string);
+    std::string getDefFormationID();
+    void setDefFormationID(std::string);
+    std::string getDefSupportID();
+    void setDefSupportID(std::string);
+    int getBattleCnt();
+    void setBattleCnt(int);
+    int getWinCnt();
+    void setWinCnt(int);
+    int getAtkSeriesWinCnt();
+    void setAtkSeriesWinCnt(int);
+    int getBattleCntAccept();
+    void setBattleCntAccept(int);
+    int getWinCntAccept();
+    void setWinCntAccept(int);
+    std::string getBattleNum();
+    void setBattleNum(std::string);
+    bool isBattleNum();
+    int getTotalCbp();
+    void setTotalCbp(int);
+    int getAllWinCnt();
+    void setAllWinCnt(int);
+    int getAllSeriesWinCnt();
+    void setAllSeriesWinCnt(int);
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    int m_30;
+    char _p34[0x4];
+    std::string m_38;
+    std::string m_50;
+    std::string m_68;
+    std::string m_80;
+    std::string m_98;
+    std::string m_b0;
+    std::string m_c8;
+    int m_e0;
+    int m_e4;
+    int m_e8;
+    int m_ec;
+    int m_f0;
+    char _pf4[0x4];
+    std::string m_f8;
+    int m_110;
+    int m_114;
+    int m_118;
+};

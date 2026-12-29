@@ -1,0 +1,133 @@
+#pragma once
+// BattleActionStatus: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class BattleActionStatus : public cocos2d::CCObject {
+public:
+    virtual int getReserveAtkPer() const; // 0x28
+    virtual void setReserveAtkPer(int); // 0x30
+    BattleActionStatus();
+    void clear(bool, bool);
+    ~BattleActionStatus();
+    void clearReserve();
+    float reflectReserve();
+    float getReviseAtkAdd();
+    void setReviseAtkAdd(float);
+    float getReviseAtkPer();
+    void setReviseAtkPer(float);
+    float incReviseAtkPer(float);
+    int getAddBadCondition();
+    void setAddBadCondition(int);
+    float getReviseCritical();
+    void setReviseCritical(float);
+    int getReviseComboFrame();
+    void setReviseComboFrame(int);
+    float getReviseBattleCrystal();
+    void setReviseBattleCrystal(float);
+    float getReviseHeartCrystal();
+    void setReviseHeartCrystal(float);
+    void setReviseDamagePer(float);
+    float getReviseDamagePer();
+    void setDorainHpPer(int);
+    int getDorainHpPer();
+    void setSubElements(std::string);
+    std::string getSubElements();
+    bool isSubElement(int);
+    void incReserveAtkPer(int);
+    int getProcId();
+    void setProcId(int);
+    void setMitigationAtkPer(float);
+    float getMitigationAtkPer();
+    float getMitigationActive();
+    float getMitigationPassive();
+    int getMitigationFire();
+    int getMitigationWater();
+    int getMitigationThunder();
+    int getMitigationLight();
+    int getMitigationDark();
+    int getMitigationEarth();
+    void setMitigationAtkAdd(float);
+    float getMitigationAtkAdd();
+    void setMitigationActive(float);
+    void setMitigationPassive(float);
+    void setMitigationFire(int);
+    void setMitigationWater(int);
+    void setMitigationThunder(int);
+    void setMitigationLight(int);
+    void setMitigationDark(int);
+    void setMitigationEarth(int);
+    float getMitigationPer(int, bool);
+    void setMitigationCap(float);
+    float getMitigationCap();
+    void clearProcIdData(bool);
+    // members
+    char _p15[0x3];
+    float m_18;
+    bool m_1c;
+    char _p1d[0x2];
+    bool m_1f;
+    int m_20;
+    float m_24;
+    bool m_28;
+    char _p29[0x2];
+    bool m_2b;
+    float m_2c;
+    SafeInt m_30;
+    float m_3c;
+    bool m_40;
+    char _p41[0x2];
+    bool m_43;
+    int m_44;
+    SafeInt m_48;
+    float m_54;
+    bool m_58;
+    char _p59[0x2];
+    bool m_5b;
+    int m_5c;
+    float m_60;
+    bool m_64;
+    char _p65[0x2];
+    bool m_67;
+    int m_68;
+    SafeInt m_6c;
+    SafeInt m_78;
+    char _p84[0x4];
+    std::string m_88;
+    int m_a0;
+    int m_a4;
+    float m_a8;
+    bool m_ac;
+    char _pad[0x2];
+    bool m_af;
+    int m_b0;
+    float m_b4;
+    bool m_b8;
+    char _pb9[0x2];
+    bool m_bb;
+    int m_bc;
+    float m_c0;
+    bool m_c4;
+    char _pc5[0x2];
+    bool m_c7;
+    int m_c8;
+    float m_cc;
+    bool m_d0;
+    char _pd1[0x2];
+    bool m_d3;
+    int m_d4;
+    int m_d8;
+    int m_dc;
+    int m_e0;
+    int m_e4;
+    int m_e8;
+    int m_ec;
+    int m_f0;
+};

@@ -1,0 +1,91 @@
+#pragma once
+// SummonerImageMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class SummonerImageMst : public cocos2d::CCObject {
+public:
+    SummonerImageMst();
+    ~SummonerImageMst();
+    void setSummonerImgID(std::string);
+    std::string getSummonerImgID();
+    void setSummonerImgName(std::string);
+    std::string getSummonerImgName();
+    void setElememt(int);
+    int getElement();
+    void setSex(int);
+    int getSex();
+    void setSummonerArmID(std::string);
+    std::string getSummonerArmID();
+    void setSummonerHairID(std::string);
+    std::string getSummonerHairID();
+    void setImgFullUp(std::string);
+    std::string getImgFullUp();
+    void setImgFullDown(std::string);
+    std::string getImgFullDown();
+    void setImgBattle(std::string);
+    std::string getImgBattle();
+    void setImgThum(std::string);
+    std::string getImgThum();
+    void setImgAnimeHead(std::string);
+    std::string getImgAnimeHead();
+    void setImgAnimeBody(std::string);
+    std::string getImgAnimeBody();
+    void setImgCgg(std::string);
+    std::string getImgCgg();
+    void setImgCgs(std::string);
+    std::string getImgCgs();
+    void setImgCgsMove(std::string);
+    std::string getImgCgsMove();
+    void setImgCgsAtk(std::string);
+    std::string getImgCgsAtk();
+    void setImgCgsSkill(std::string);
+    std::string getImgCgsSkill();
+    void setHomeImgPos(std::string);
+    std::string getHomeImgPos();
+    void setDetailImgPos(std::string);
+    std::string getDetailImgPos();
+    void setConfirmImgPos(std::string);
+    std::string getConfirmImgPos();
+    void setCutInImgPos(std::string);
+    std::string getCutInImgPos();
+    void setSummonImgPos(std::string);
+    std::string getSummonImgPos();
+    void setHpDispPos(std::string);
+    std::string getHpDispPos();
+    void setCursorDispPos(std::string);
+    std::string getCursorDispPos();
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    std::string m_30;
+    int m_48;
+    int m_4c;
+    std::string m_50;
+    std::string m_68;
+    std::string m_80;
+    std::string m_98;
+    std::string m_b0;
+    std::string m_c8;
+    std::string m_e0;
+    std::string m_f8;
+    std::string m_110;
+    std::string m_128;
+    std::string m_140;
+    std::string m_158;
+    std::string m_170;
+    std::string m_188;
+    std::string m_1a0;
+    std::string m_1b8;
+    std::string m_1d0;
+    std::string m_1e8;
+    std::string m_200;
+    std::string m_218;
+};

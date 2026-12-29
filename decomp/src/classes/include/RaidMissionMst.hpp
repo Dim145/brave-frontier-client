@@ -1,0 +1,86 @@
+#pragma once
+// RaidMissionMst: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class RaidMissionMst : public cocos2d::CCObject {
+public:
+    RaidMissionMst();
+    ~RaidMissionMst();
+    std::string getMissionID();
+    void setMissionID(std::string);
+    std::string getMissionName();
+    void setMissionName(std::string);
+    std::string getDescription();
+    void setDescription(std::string);
+    int getRC();
+    void setRC(int);
+    std::string getMapID();
+    void setMapID(std::string);
+    int getTimeLimit();
+    void setTimeLimit(int);
+    int getMemberLimit();
+    void setMemberLimit(int);
+    std::string getNeedMissionID();
+    void setNeedMissionID(std::string);
+    int getRCUpFlg();
+    void setRCUpFlg(int);
+    int getZel();
+    void setZel(int);
+    int getKarma();
+    void setKarma(int);
+    int getFriendPoint();
+    void setFriendPoint(int);
+    std::string getComment();
+    void setComment(std::string);
+    std::string getIconImg();
+    void setIconImg(std::string);
+    std::string getFrameImg();
+    void setFrameImg(std::string);
+    std::string getFieldBgm();
+    void setFieldBgm(std::string);
+    std::string getScenarloRelease();
+    void setScenarloRelease(std::string);
+    std::string getScenarloEnd();
+    void setScenarloEnd(std::string);
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    bool m_30;
+    char _p31[0xf];
+    void* m_40;
+    bool m_48;
+    char _p49[0xf];
+    void* m_58;
+    int m_60;
+    char _p64[0x4];
+    std::string m_68;
+    bool m_80;
+    char _p81[0xf];
+    void* m_90;
+    int m_98;
+    int m_9c;
+    std::string m_a0;
+    int m_b8;
+    char _pbc[0x8];
+    int m_c4;
+    int m_c8;
+    int m_cc;
+    bool m_d0;
+    char _pd1[0xf];
+    void* m_e0;
+    std::string m_e8;
+    std::string m_100;
+    int m_118;
+    char _p11c[0x4];
+    std::string m_120;
+    std::string m_138;
+    std::string m_150;
+};

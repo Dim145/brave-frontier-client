@@ -1,0 +1,86 @@
+#pragma once
+// ColosseumBattleEnemyInfo: generated from the library. Names and offsets are exact, return types and member types are guesses (refine them).
+#include <string>
+#include <map>
+#include <vector>
+#include <list>
+#include <set>
+#include <deque>
+#include "cocos2d.h"
+#include "CCMutableArray.h"
+#include "CCMutableDictionary.h"
+#include <SafeInt.hpp>
+class ColosseumBattleEnemyInfo : public cocos2d::CCObject {
+public:
+    static ColosseumBattleEnemyInfo* shared();
+    ColosseumBattleEnemyInfo();
+    void clear();
+    ~ColosseumBattleEnemyInfo();
+    std::string getUserID();
+    void setUserID(std::string);
+    std::string getBattleNum();
+    void setBattleNum(std::string);
+    std::string getHandleName();
+    void setHandleName(std::string);
+    int getLv();
+    void setLv(int);
+    int getBattleCnt();
+    void setBattleCnt(int);
+    int getWinCnt();
+    void setWinCnt(int);
+    int getLoseCnt();
+    std::string getUserTeamInfo();
+    void setUserTeamInfo(std::string);
+    std::string getAtkPartyInfo();
+    void setAtkPartyInfo(std::string);
+    std::string getDefpartyInfo();
+    void setDefpartyInfo(std::string);
+    std::string getUserUnitInfo();
+    void setUserUnitInfo(std::string);
+    std::string getAtkFormationID();
+    void setAtkFormationID(std::string);
+    std::string getAtkSupportID();
+    void setAtkSupportID(std::string);
+    std::string getDefFormationID();
+    void setDefFormationID(std::string);
+    std::string getDefSupportID();
+    void setDefSupportID(std::string);
+    std::string getFriendMessage();
+    void setFriendMessage(std::string);
+    std::string getFriendID();
+    void setFriendID(std::string);
+    int getExtraFlg();
+    void setExtraFlg(int);
+    int getRuleIDF();
+    void setRuleIDF(int);
+    int getRuleIDL();
+    void setRuleIDL(int);
+    int getTotalCbp();
+    void setTotalCbp(int);
+    int getCurrentPosition();
+    void setCurrentPositio(int);
+    // members
+    char _p15[0x3];
+    std::string m_18;
+    std::string m_30;
+    std::string m_48;
+    int m_60;
+    int m_64;
+    int m_68;
+    char _p6c[0x4];
+    std::string m_70;
+    std::string m_88;
+    std::string m_a0;
+    std::string m_b8;
+    std::string m_d0;
+    std::string m_e8;
+    std::string m_100;
+    std::string m_118;
+    std::string m_130;
+    std::string m_148;
+    int m_160;
+    int m_164;
+    int m_168;
+    int m_16c;
+    int m_170;
+};
